@@ -1,0 +1,61 @@
+OVERPASS TURBO - what to type in the Wizard
+===========================================
+
+STEPS (the same for every file)
+1. Open https://overpass-turbo.eu
+2. Zoom to Etna: click the magnifying glass on the left of the map, type "Etna",
+   then zoom out with the mouse wheel until the whole volcano is visible.
+   (the search only covers the visible area: {{bbox}} in the query)
+3. Click "Wizard", paste the line given below and click "Build and run query".
+4. Only for POINTS (huts, peaks/viewpoints, craters/caves, monuments): in the generated
+   query change the last line from   out geom;   to   out center;   and click "Run" again.
+   (buildings then become one point at their centre)
+5. Export -> GeoJSON -> download, rename the file as shown and put it in tools/raw/.
+
+
+1) TRAILS  -> tools/raw/hiking.geojson   (keep out geom;)
+---------------------------------------------------------
+route=hiking
+
+
+2) HUTS  -> tools/raw/shelter.geojson   (change to out center;)
+---------------------------------------------------------------
+tourism=alpine_hut or tourism=wilderness_hut or amenity=shelter or (tourism=hotel and name~Rifugio)
+
+
+3) PEAKS AND VIEWPOINTS  -> tools/raw/viewpoints.geojson   (change to out center;)
+----------------------------------------------------------------------------------
+tourism=viewpoint or natural=peak
+
+
+4) CRATERS AND CAVES  -> tools/raw/caves.geojson   (change to out center;)
+--------------------------------------------------------------------------
+natural=volcano or natural=cave_entrance
+
+
+5) PARK BOUNDARY  -> tools/raw/boundaries.geojson   (keep out geom;)
+-------------------------------------------------------------------
+boundary=protected_area and name~Etna
+
+   (returns the Etna Park and the Mount Etna UNESCO area: the script only uses the park,
+    relation/14398078)
+
+
+6) MONUMENTS  -> tools/raw/monuments.geojson   (change to out center;)
+----------------------------------------------------------------------
+name~"Ilice di Carrinu" or name~"Osservatorio Astrofisico di Catania" or name~"San Nicolò l'Arena"
+
+
+AFTER OVERPASS
+--------------
+cd tools
+python3 prepare_data.py
+
+  Step 1: tools/raw/*.geojson -> data/geojson/*.geojson
+          (removes unnamed features, features outside the park and duplicates,
+           keeps only the properties used by the map)
+  Step 2: data/geojson/*.geojson -> data/js/*.js
+          (the same GeoJSON assigned to a variable, loaded by index.html)
+
+The summit area (restricted.geojson) and the Valle del Bove (valledelbove.geojson) do not come
+from Overpass: they are drawn by hand in geojson.io and saved directly in data/geojson/.

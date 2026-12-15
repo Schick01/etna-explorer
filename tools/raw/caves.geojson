@@ -1,0 +1,5256 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-14T12:34:51Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/58999222",
+      "properties": {
+        "@id": "node/58999222",
+        "description": "Active composite stratovolcano. Several relatively big eruptions during each year",
+        "ele": "3403",
+        "name": "Etna",
+        "name:ar": "جبل إتنا",
+        "name:de": "Ätna",
+        "name:en": "Etna",
+        "name:it": "Etna",
+        "name:ku": "Çiyayê Etna",
+        "name:ru": "Этна",
+        "name:tr": "Etna Yanardağı",
+        "natural": "volcano",
+        "old_name:ar": "جبل النار",
+        "prominence": "3403",
+        "short_name:ar": "إتنا",
+        "source:prominence": "Highest peak of Sicily Island",
+        "volcano:status": "active",
+        "volcano:type": "stratovolcano",
+        "wheelchair": "no",
+        "wikidata": "Q16990",
+        "wikipedia": "it:Etna"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9940321,
+          37.7510251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/418157745",
+      "properties": {
+        "@id": "node/418157745",
+        "ele": "1886",
+        "name": "Crateri Silvestri inferiori",
+        "natural": "volcano",
+        "volcano:status": "dormant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0050316,
+          37.6976338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/418158100",
+      "properties": {
+        "@id": "node/418158100",
+        "ele": "2001",
+        "name": "Crateri Silvestri superiori",
+        "natural": "volcano",
+        "volcano:status": "dormant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0047531,
+          37.7012907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/418165350",
+      "properties": {
+        "@id": "node/418165350",
+        "ele": "2648",
+        "name": "Montagnola",
+        "natural": "volcano"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0051103,
+          37.7176665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/418567974",
+      "properties": {
+        "@id": "node/418567974",
+        "ele": "1838",
+        "name": "Monte Centenari",
+        "natural": "volcano",
+        "note": "Eruzione 1852",
+        "volcano:status": "dormant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0346234,
+          37.7340449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/441413717",
+      "properties": {
+        "@id": "node/441413717",
+        "alt_name": "Monte Josemaría Escrivá",
+        "ele": "2672",
+        "name": "Cratere Piano del Lago o Escrivà",
+        "natural": "volcano",
+        "volcano:status": "dormant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0046662,
+          37.7225297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/441414520",
+      "properties": {
+        "@id": "node/441414520",
+        "ele": "3294",
+        "name": "Cratere di Sud-Est",
+        "name:de": "Südostkrater",
+        "name:en": "South East Crater",
+        "name:it": "Cratere di Sud-Est",
+        "name:ru": "Юго-восточный кратер",
+        "natural": "volcano",
+        "volcano:status": "active"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9985148,
+          37.7477637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/441414522",
+      "properties": {
+        "@id": "node/441414522",
+        "ele": "3327",
+        "name": "Cratere di Nord-Est",
+        "name:de": "Nordostkrater",
+        "name:en": "North East Crater",
+        "name:it": "Cratere di Nord-Est",
+        "name:ru": "Северо-восточный кратер",
+        "natural": "volcano",
+        "volcano:status": "active",
+        "wikimedia_commons": "File:Cratere di Nord-Est - Etna2.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9964428,
+          37.754841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/443142157",
+      "properties": {
+        "@id": "node/443142157",
+        "ele": "2086",
+        "name": "Monte Simone",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0370394,
+          37.7514441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/448917879",
+      "properties": {
+        "@id": "node/448917879",
+        "name": "Grotta del Santo",
+        "natural": "cave_entrance",
+        "tourism": "attraction"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8758732,
+          37.7091647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/459810840",
+      "properties": {
+        "@id": "node/459810840",
+        "name": "Grotta Catanese I",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9393622,
+          37.6482362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/459826135",
+      "properties": {
+        "@id": "node/459826135",
+        "name": "Grotta di Vadalato",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8919286,
+          37.6457172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/459944018",
+      "properties": {
+        "@id": "node/459944018",
+        "name": "Grotta Spitalieri",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8693478,
+          37.6707577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/459962799",
+      "properties": {
+        "@id": "node/459962799",
+        "name": "Grotta della Matrice",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8637479,
+          37.6459265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/463204948",
+      "properties": {
+        "@id": "node/463204948",
+        "name": "Grotta Sberno",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8540776,
+          37.6485614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/463215704",
+      "properties": {
+        "@id": "node/463215704",
+        "name": "Grotta Catanese II",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9396661,
+          37.6482615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/488308977",
+      "properties": {
+        "@id": "node/488308977",
+        "ele": "1721",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0594796,
+          37.7759932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/488308999",
+      "properties": {
+        "@id": "node/488308999",
+        "ele": "1717",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.056972,
+          37.7762682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/488309019",
+      "properties": {
+        "@id": "node/488309019",
+        "ele": "1728.1",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0548744,
+          37.775454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/488309040",
+      "properties": {
+        "@id": "node/488309040",
+        "ele": "1736",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0524892,
+          37.7752361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/488313530",
+      "properties": {
+        "@id": "node/488313530",
+        "ele": "2162.0",
+        "name": "Monte Nero delle Concazze",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0209839,
+          37.7863262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/510782027",
+      "properties": {
+        "@id": "node/510782027",
+        "access": "yes",
+        "description": "Modesta grotta di scorrimento lavico, adattata nel 1776 a neviera e già proprietà dei Cavalieri di Malta. Intorno alla seconda metà del XIX secolo l'ambiente venne creduta una trappola creata artificialmente da briganti e ribattezzata Grotta dei Ladroni.",
+        "ele": "1540",
+        "historic": "ruins",
+        "loc_name": "Grotta dei Ladroni",
+        "name": "Grotta della Neve",
+        "natural": "cave_entrance",
+        "reservation": "no",
+        "source": "GPS",
+        "start_date": "1776",
+        "tourism": "attraction",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0716908,
+          37.7714553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/619537906",
+      "properties": {
+        "@id": "node/619537906",
+        "name": "Grotta delle Palombe",
+        "natural": "cave_entrance",
+        "wikidata": "Q3777056",
+        "wikipedia": "it:Grotta delle Palombe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0063025,
+          37.6237025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/665493500",
+      "properties": {
+        "@id": "node/665493500",
+        "access": "no",
+        "fee": "no",
+        "name": "Grotta di Santa Barbara",
+        "natural": "cave_entrance",
+        "opening_hours": "24/7",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9751958,
+          37.6986208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/686326646",
+      "properties": {
+        "@id": "node/686326646",
+        "access": "yes",
+        "ele": "2030",
+        "fee": "no",
+        "name": "Grotta del Gelo",
+        "natural": "cave_entrance",
+        "source": "GPS",
+        "wikidata": "Q3117235",
+        "wikipedia": "it:Grotta del Gelo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9840939,
+          37.8044059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/704409517",
+      "properties": {
+        "@id": "node/704409517",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8737599,
+          37.6292668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/710650472",
+      "properties": {
+        "@id": "node/710650472",
+        "name": "Hornito",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9516175,
+          37.7330262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/710650477",
+      "properties": {
+        "@id": "node/710650477",
+        "name": "Grotta Monte Nunziata",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9525396,
+          37.763206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/718560931",
+      "properties": {
+        "@id": "node/718560931",
+        "fee": "no",
+        "name": "Grotta delle Vanette 1",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9427617,
+          37.7838078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/734657650",
+      "properties": {
+        "@id": "node/734657650",
+        "fee": "no",
+        "name": "Grotta dei Lamponi 1",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0114345,
+          37.8194669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/734657658",
+      "properties": {
+        "@id": "node/734657658",
+        "ele": "1737",
+        "fee": "no",
+        "name": "Grotta dei Lamponi 2",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0106637,
+          37.8185054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/742863870",
+      "properties": {
+        "@id": "node/742863870",
+        "name": "Grotta di Monte Cicirello",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.07076,
+          37.6698051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/913643866",
+      "properties": {
+        "@id": "node/913643866",
+        "name": "Grotta Comune",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0683342,
+          37.6509224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/937834657",
+      "properties": {
+        "@id": "node/937834657",
+        "name": "Grotta di Serracozzo",
+        "natural": "cave_entrance",
+        "note": "1971"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0539586,
+          37.7563325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1284871450",
+      "properties": {
+        "@id": "node/1284871450",
+        "ele": "2845",
+        "name": "Monte Frumento Supino",
+        "natural": "volcano",
+        "volcano:status": "dormant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9948025,
+          37.7328077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1537281986",
+      "properties": {
+        "@id": "node/1537281986",
+        "name": "Grotta dei Buoi",
+        "natural": "cave_entrance",
+        "source": "GPS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0733207,
+          37.8639012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1547593439",
+      "properties": {
+        "@id": "node/1547593439",
+        "name": "Grotta dei Tre Livelli",
+        "natural": "cave_entrance",
+        "source": "GPS, WMS Sizilien"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0331829,
+          37.6994325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2054049778",
+      "properties": {
+        "@id": "node/2054049778",
+        "name": "Grotta delle Femmine",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0237216,
+          37.8253505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2054049779",
+      "properties": {
+        "@id": "node/2054049779",
+        "name": "Grotta delle Palombe",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0279507,
+          37.8272002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255020133",
+      "properties": {
+        "@id": "node/2255020133",
+        "ele": "2564",
+        "name": "Cisternazza",
+        "natural": "volcano"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.008374,
+          37.7257187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255587425",
+      "properties": {
+        "@id": "node/2255587425",
+        "ele": "3290",
+        "name": "Nuovo Cratere di Sud-Est",
+        "name:de": "Neuer Südostkrater",
+        "name:en": "New South East Crater",
+        "name:it": "Nuovo Cratere di Sud-Est",
+        "name:ru": "Новый юго-восточный кратер",
+        "natural": "volcano",
+        "volcano:status": "active"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0015191,
+          37.7459852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2330585867",
+      "properties": {
+        "@id": "node/2330585867",
+        "alt_name": "Grotta del Collegio",
+        "fee": "no",
+        "name": "Grotta della Neve",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8643999,
+          37.7470209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2377487924",
+      "properties": {
+        "@id": "node/2377487924",
+        "name": "Grotta di Monte Salto del Cane",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0373331,
+          37.6800526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2377489818",
+      "properties": {
+        "@id": "node/2377489818",
+        "name": "Grotte di Casa del Vescovo",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0251645,
+          37.6967246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2377489819",
+      "properties": {
+        "@id": "node/2377489819",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0250897,
+          37.6955844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2377489820",
+      "properties": {
+        "@id": "node/2377489820",
+        "description": "Si tratta di neviere utilizzate all'interno di varie cavità laviche di forma irregolare",
+        "ele": "1680",
+        "historic": "ruins",
+        "name": "Neviera di Casa del Vescovo",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0251555,
+          37.6969205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2377489821",
+      "properties": {
+        "@id": "node/2377489821",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.025048,
+          37.6969295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2377492977",
+      "properties": {
+        "@id": "node/2377492977",
+        "name": "Grotta Cassone",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0494656,
+          37.6988777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2391294515",
+      "properties": {
+        "@id": "node/2391294515",
+        "name": "Bocche Vituddi inferiore",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9410356,
+          37.7360694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2414238519",
+      "properties": {
+        "@id": "node/2414238519",
+        "fee": "no",
+        "name": "Grotta delle Vanette 2",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.942581,
+          37.7837903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2477152938",
+      "properties": {
+        "@id": "node/2477152938",
+        "name": "Grotta dell'Angelo 1",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9372334,
+          37.7663012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2477152942",
+      "properties": {
+        "@id": "node/2477152942",
+        "name": "Grotta dell'Angelo 2",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.936204,
+          37.7663149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2628503653",
+      "properties": {
+        "@id": "node/2628503653",
+        "name": "Grotta di Monte Arcimis",
+        "natural": "cave_entrance",
+        "tourism": "attraction"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0691962,
+          37.6876367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2628535332",
+      "properties": {
+        "@id": "node/2628535332",
+        "name": "Grotta del Gatto",
+        "natural": "cave_entrance",
+        "tourism": "attraction",
+        "wikidata": "Q67375422"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0857563,
+          37.6830654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2788963654",
+      "properties": {
+        "@id": "node/2788963654",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.92634,
+          37.7640974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2867529645",
+      "properties": {
+        "@id": "node/2867529645",
+        "access": "yes",
+        "fee": "no",
+        "historic": "mine",
+        "length": "8",
+        "name": "Grotte della Farina",
+        "natural": "cave_entrance",
+        "opening_hours": "24/7",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8487508,
+          37.862272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2933407604",
+      "properties": {
+        "@id": "node/2933407604",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0242681,
+          37.6774195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2974613835",
+      "properties": {
+        "@id": "node/2974613835",
+        "ele": "2003",
+        "name": "Grotta di Aci",
+        "natural": "cave_entrance",
+        "source": "gps"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9883125,
+          37.8063687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3006385235",
+      "properties": {
+        "@id": "node/3006385235",
+        "natural": "volcano",
+        "volcano:status": "dormant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0281628,
+          37.8004107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3006385236",
+      "properties": {
+        "@id": "node/3006385236",
+        "natural": "volcano",
+        "volcano:status": "dormant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0287544,
+          37.8009034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3006385237",
+      "properties": {
+        "@id": "node/3006385237",
+        "natural": "volcano",
+        "volcano:status": "dormant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0292327,
+          37.801189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3006385238",
+      "properties": {
+        "@id": "node/3006385238",
+        "natural": "volcano",
+        "volcano:status": "dormant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0296614,
+          37.8015613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3080586367",
+      "properties": {
+        "@id": "node/3080586367",
+        "ele": "1380",
+        "name": "Grotta di Schadlish",
+        "natural": "cave_entrance",
+        "note": "Lunghezza 112m"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9900318,
+          37.8342027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3084368145",
+      "properties": {
+        "@id": "node/3084368145",
+        "ele": "1955",
+        "name": "Monte dei Morti",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9924014,
+          37.8098191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3167584290",
+      "properties": {
+        "@id": "node/3167584290",
+        "name": "Bocche Vituddi Superiore",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9507114,
+          37.7378197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3246069856",
+      "properties": {
+        "@id": "node/3246069856",
+        "name": "Grotta d'Angela",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9714582,
+          37.6382885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3246069857",
+      "properties": {
+        "@id": "node/3246069857",
+        "name": "Grotta d'Angela",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9716683,
+          37.6385645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3277074531",
+      "properties": {
+        "@id": "node/3277074531",
+        "fee": "no",
+        "name": "Paleo-Cave",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9379784,
+          37.6506859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3378608107",
+      "properties": {
+        "@id": "node/3378608107",
+        "name": "Bocche del 1928 di Fosse Santoro 1",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1023804,
+          37.7754876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3378608108",
+      "properties": {
+        "@id": "node/3378608108",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0652264,
+          37.8424319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3378608109",
+      "properties": {
+        "@id": "node/3378608109",
+        "fee": "no",
+        "name": "Grotta di Riconco di Liricio",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0652511,
+          37.8421651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3378680845",
+      "properties": {
+        "@id": "node/3378680845",
+        "name": "Abisso di Monte Nero",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0327163,
+          37.8062544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3378680846",
+      "properties": {
+        "@id": "node/3378680846",
+        "name": "Bocche del 1928 di Fosse Santoro 2",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1016859,
+          37.7755247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3378680847",
+      "properties": {
+        "@id": "node/3378680847",
+        "name": "Bocche del 1928 di Fosse Santoro 3",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1010778,
+          37.7753581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3384584427",
+      "properties": {
+        "@id": "node/3384584427",
+        "name": "Grotta del Burrò",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9343746,
+          37.8267131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3458504744",
+      "properties": {
+        "@id": "node/3458504744",
+        "name": "Grotta delle Scupettate",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9473729,
+          37.6505362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3680905408",
+      "properties": {
+        "@id": "node/3680905408",
+        "ele": "1318.9",
+        "name": "Cratere Monte Grosso",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0059613,
+          37.6711795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3699314322",
+      "properties": {
+        "@id": "node/3699314322",
+        "fee": "no",
+        "name": "Grotta di Monte Nero",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0309236,
+          37.8131191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3699314323",
+      "properties": {
+        "@id": "node/3699314323",
+        "name": "Grotta delle Femmine di Monte Nero",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0318038,
+          37.8103219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3699323232",
+      "properties": {
+        "@id": "node/3699323232",
+        "fee": "no",
+        "name": "Grotta degli Archi",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9667803,
+          37.7276175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3699350852",
+      "properties": {
+        "@id": "node/3699350852",
+        "fee": "no",
+        "name": "Grotta Intraleo",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9091918,
+          37.7202815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3699422265",
+      "properties": {
+        "@id": "node/3699422265",
+        "fee": "no",
+        "name": "Grotta Monte Gemmellaro 1",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0087646,
+          37.6760627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3699424631",
+      "properties": {
+        "@id": "node/3699424631",
+        "fee": "no",
+        "name": "Grotta Monte Gemmellaro 2",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0085877,
+          37.6753247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3700738935",
+      "properties": {
+        "@id": "node/3700738935",
+        "name": "Neviera",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0285598,
+          37.6923834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3700742473",
+      "properties": {
+        "@id": "node/3700742473",
+        "description": "Si tratta di una galleria di scorrimento a cui si può accedere attraverso distinti ingressi, strisciando. ",
+        "ele": "1525",
+        "fee": "no",
+        "name": "Grotta di Serra Pizzuta Calvarina",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.034012,
+          37.6803448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3700793438",
+      "properties": {
+        "@id": "node/3700793438",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0340788,
+          37.6983524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3700798642",
+      "properties": {
+        "@id": "node/3700798642",
+        "name": "Grotta del Coniglio",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0539407,
+          37.6993415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3700802621",
+      "properties": {
+        "@id": "node/3700802621",
+        "name": "Grotta Acqua Vitale",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0577266,
+          37.6968462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3700802623",
+      "properties": {
+        "@id": "node/3700802623",
+        "name": "Grotta del Turco",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0548784,
+          37.7048977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3700835376",
+      "properties": {
+        "@id": "node/3700835376",
+        "access": "yes",
+        "name": "Grotta di Pitagora",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0175183,
+          37.7058333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702115606",
+      "properties": {
+        "@id": "node/3702115606",
+        "name": "Grotta del Brigante",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9343026,
+          37.7155588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702158909",
+      "properties": {
+        "@id": "node/3702158909",
+        "fee": "no",
+        "name": "Grotta Monpeloso",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0359834,
+          37.6300299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702168854",
+      "properties": {
+        "@id": "node/3702168854",
+        "fee": "no",
+        "name": "Grotta Gussonea",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9671512,
+          37.6976896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702210250",
+      "properties": {
+        "@id": "node/3702210250",
+        "name": "Grotta dell'Angelo 3",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9344849,
+          37.7665087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702292039",
+      "properties": {
+        "@id": "node/3702292039",
+        "name": "Grotta Monte Zappinazzo",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0400904,
+          37.7770654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702294759",
+      "properties": {
+        "@id": "node/3702294759",
+        "fee": "no",
+        "name": "Grotta Monte Nero delle Concazze",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0229532,
+          37.7862648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702303839",
+      "properties": {
+        "@id": "node/3702303839",
+        "fee": "no",
+        "name": "Grotta di Corruccio",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0749901,
+          37.8104089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702326491",
+      "properties": {
+        "@id": "node/3702326491",
+        "name": "Grotta dei Rotoli",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0763913,
+          37.7895809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702332865",
+      "properties": {
+        "@id": "node/3702332865",
+        "fee": "no",
+        "name": "Grotta Piano Porcaria",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1080107,
+          37.7978239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702333066",
+      "properties": {
+        "@id": "node/3702333066",
+        "name": "Grotta Piano Noce",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1053276,
+          37.7883792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702335297",
+      "properties": {
+        "@id": "node/3702335297",
+        "fee": "no",
+        "name": "Grotta Monte Stornello",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1189224,
+          37.7937596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702337575",
+      "properties": {
+        "@id": "node/3702337575",
+        "fee": "no",
+        "name": "Grotta del Porcospino",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.117935,
+          37.7983499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702347364",
+      "properties": {
+        "@id": "node/3702347364",
+        "fee": "no",
+        "name": "Grotta di Scorciavacca",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1383287,
+          37.7793845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702390215",
+      "properties": {
+        "@id": "node/3702390215",
+        "name": "Grotta dei Rotoli",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0768194,
+          37.7905369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702398990",
+      "properties": {
+        "@id": "node/3702398990",
+        "name": "Grotta Marsal",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0058291,
+          37.8138119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702422100",
+      "properties": {
+        "@id": "node/3702422100",
+        "name": "Grotta del Corsaro",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9958918,
+          37.7010095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702470726",
+      "properties": {
+        "@id": "node/3702470726",
+        "access": "private",
+        "fee": "no",
+        "name": "Grotta di Monte Dolce",
+        "natural": "cave_entrance",
+        "opening_hours": "closed",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.06503,
+          37.8536913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3715598463",
+      "properties": {
+        "@id": "node/3715598463",
+        "access": "yes",
+        "ele": "2200",
+        "fee": "no",
+        "name": "Grotta del Lago",
+        "natural": "cave_entrance",
+        "note": "added \"grotta del lago\" at 2200 m elevation ... path from grotta del gelo needs fine tuning"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9975338,
+          37.800443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3839293133",
+      "properties": {
+        "@id": "node/3839293133",
+        "fee": "no",
+        "name": "Grotta della sciara Galifi",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9717332,
+          37.6336575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3868904374",
+      "properties": {
+        "@id": "node/3868904374",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.087543,
+          37.795162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3914928770",
+      "properties": {
+        "@id": "node/3914928770",
+        "ele": "1734",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0525929,
+          37.7746563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3914928789",
+      "properties": {
+        "@id": "node/3914928789",
+        "ele": "1766.6",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0540948,
+          37.7753006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3914928796",
+      "properties": {
+        "@id": "node/3914928796",
+        "ele": "1768.5",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0532996,
+          37.7754493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3939547857",
+      "properties": {
+        "@id": "node/3939547857",
+        "access": "permissive",
+        "description": "La Pietracannone è una cavità formatasi con la combustione  di un albero durante una colata lavica: distrutto l'albero è rimasto il vuoto cilindrico dove esisteva il fusto.\nSebbene sia esplorabile, non è di comodo accesso.",
+        "fee": "no",
+        "name": "Grotta Pietracannone",
+        "name:scn": "Petracannuni",
+        "natural": "cave_entrance",
+        "note": "diametro del cilindro: ca. 90 cm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0881009,
+          37.7473468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340513805",
+      "properties": {
+        "@id": "node/4340513805",
+        "name": "Grotta KTM",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0343165,
+          37.697821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340513806",
+      "properties": {
+        "@id": "node/4340513806",
+        "name": "Grotta dei Tre Livelli (entrata 3)",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0348646,
+          37.697582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340517213",
+      "properties": {
+        "@id": "node/4340517213",
+        "name": "Grotta Salto della Giumenta Alta",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0632211,
+          37.7182405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340517214",
+      "properties": {
+        "@id": "node/4340517214",
+        "name": "Grotta Salto della Giumenta Bassa",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0661198,
+          37.7171363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340539259",
+      "properties": {
+        "@id": "node/4340539259",
+        "name": "Cono eruzione 2001",
+        "natural": "volcano",
+        "volcano:status": "dormant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0039172,
+          37.7048982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340539260",
+      "properties": {
+        "@id": "node/4340539260",
+        "fee": "no",
+        "name": "Abisso Eruzione 1892",
+        "natural": "cave_entrance",
+        "note": "L'ingresso della cavità è stato ricoperto dalla colata del luglio 2001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0025469,
+          37.7039576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340545602",
+      "properties": {
+        "@id": "node/4340545602",
+        "name": "Galleria Pietra Bianca",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0914784,
+          37.7043937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340556382",
+      "properties": {
+        "@id": "node/4340556382",
+        "name": "Grotta dei Faggi - 1676 slm",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0127358,
+          37.6872174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340561936",
+      "properties": {
+        "@id": "node/4340561936",
+        "name": "Grotta della Colata 1819",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0229227,
+          37.7239659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340561937",
+      "properties": {
+        "@id": "node/4340561937",
+        "name": "Grotta dell'Arco (ex)",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.019571,
+          37.7230869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340561938",
+      "properties": {
+        "@id": "node/4340561938",
+        "name": "Grotta della Macchia Gialla (ex)",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0171828,
+          37.7246598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340561939",
+      "properties": {
+        "@id": "node/4340561939",
+        "name": "Grotta del Fumo  (ex)",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0136017,
+          37.7247532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340593367",
+      "properties": {
+        "@id": "node/4340593367",
+        "name": "Grotta del Gallobianco",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9139527,
+          37.725561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340732334",
+      "properties": {
+        "@id": "node/4340732334",
+        "ele": "3403",
+        "name": "La Voragine",
+        "name:de": "Der Schlund",
+        "name:en": "The Chasm",
+        "natural": "volcano"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9946987,
+          37.7517864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4350127141",
+      "properties": {
+        "@id": "node/4350127141",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0848615,
+          37.8308354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4585484492",
+      "properties": {
+        "@id": "node/4585484492",
+        "name": "La Fenice",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0931688,
+          37.6893413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4712281130",
+      "properties": {
+        "@id": "node/4712281130",
+        "name": "Coni 1971",
+        "natural": "volcano"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9955029,
+          37.7444229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4712290840",
+      "properties": {
+        "@id": "node/4712290840",
+        "ele": "3380",
+        "name": "Bocca Nuova",
+        "name:de": "Neuer Krater",
+        "natural": "volcano"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9929176,
+          37.7500375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4723743574",
+      "properties": {
+        "@id": "node/4723743574",
+        "name": "Grotta di Monte Minardo 1174 m.",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8739926,
+          37.7355675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4723757485",
+      "properties": {
+        "@id": "node/4723757485",
+        "name": "Grotta di Monte Inchiuso",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8713679,
+          37.7488702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4723791201",
+      "properties": {
+        "@id": "node/4723791201",
+        "ele": "2400",
+        "geological": "volcanic_vent",
+        "name": "Bocche del 1809",
+        "natural": "volcano",
+        "note": "1809: L’eruzione inizia il 27 marzo con l’apertura di una bocca sul versante nord a quota 2400 m. Da questa bocca fuoriesce una  abbondante quantità di cenere che  raggiunge Messina, le scorie ricoprono le strade e le campagne tutto attorno a Linguaglossa",
+        "volcano:status": "dormant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0117051,
+          37.7871449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4723850300",
+      "properties": {
+        "@id": "node/4723850300",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9055782,
+          37.7454407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4906763247",
+      "properties": {
+        "@id": "node/4906763247",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0348658,
+          37.8072876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5763359632",
+      "properties": {
+        "@id": "node/5763359632",
+        "alt_name": "Grotta Brignolo",
+        "name": "Grotta del Nascituro",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.851885,
+          37.7877154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7097941895",
+      "properties": {
+        "@id": "node/7097941895",
+        "name": "Grotta dei Pastori",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1124742,
+          37.7898949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7260555563",
+      "properties": {
+        "@id": "node/7260555563",
+        "access": "yes",
+        "ele": "940",
+        "fee": "no",
+        "name": "Grotta Nonna Syria",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8491927,
+          37.7289937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7269709615",
+      "properties": {
+        "@id": "node/7269709615",
+        "name": "Grotta del Faggio",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9787419,
+          37.8221144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7269863943",
+      "properties": {
+        "@id": "node/7269863943",
+        "ele": "1432",
+        "name": "Grotta de Immiruti",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9589305,
+          37.8278342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7282538438",
+      "properties": {
+        "@id": "node/7282538438",
+        "name": "Grotta dell'Immacolata",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9587894,
+          37.6806191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7282561703",
+      "properties": {
+        "@id": "node/7282561703",
+        "name": "Grotta SS. Trinità I",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9251354,
+          37.7697986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7282581784",
+      "properties": {
+        "@id": "node/7282581784",
+        "name": "Grotta SS. Trinità II",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9247498,
+          37.7700843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7282600190",
+      "properties": {
+        "@id": "node/7282600190",
+        "name": "Grotta dei Ragazzi",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9257378,
+          37.7658505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7282600191",
+      "properties": {
+        "@id": "node/7282600191",
+        "name": "grotta Niunni",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9341044,
+          37.7646026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7282600192",
+      "properties": {
+        "@id": "node/7282600192",
+        "name": "Grotta Banella",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9248199,
+          37.7687523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7402858903",
+      "properties": {
+        "@id": "node/7402858903",
+        "access": "yes",
+        "ele": "1412",
+        "name": "Grotta Rox 1",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.957995,
+          37.8287005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7429371777",
+      "properties": {
+        "@id": "node/7429371777",
+        "ele": "2368",
+        "name": "Grotta del Diavolo",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9939262,
+          37.7933601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7504299957",
+      "properties": {
+        "@id": "node/7504299957",
+        "name": "Grotta Alice",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9576986,
+          37.8296059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7504455011",
+      "properties": {
+        "@id": "node/7504455011",
+        "name": "Grotta Rox 2",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9579586,
+          37.8287869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7504495414",
+      "properties": {
+        "@id": "node/7504495414",
+        "ele": "1471",
+        "name": "Grotta Karol",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9559424,
+          37.8261559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7504495415",
+      "properties": {
+        "@id": "node/7504495415",
+        "ele": "1465",
+        "name": "Grotta di Monte Spagnolo",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9557609,
+          37.8263722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7606781338",
+      "properties": {
+        "@id": "node/7606781338",
+        "access": "no",
+        "description": "grotta verticale",
+        "ele": "2010",
+        "fixme": "il nome, la descrizione",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0073687,
+          37.7038142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7862846957",
+      "properties": {
+        "@id": "node/7862846957",
+        "name": "Grotta Pietrabuca",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0891872,
+          37.7464991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8267852370",
+      "properties": {
+        "@id": "node/8267852370",
+        "access": "private",
+        "description": "una grotta di piccole dimensioni, chiusa da un cancelleto, con all'interno una statua della Madonna.\nL'ingresso difficilmente accessibile a causa di una grande quantità di ragnatele presenti.",
+        "name": "Grotta di San Nullo",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0843821,
+          37.6938202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8373017784",
+      "properties": {
+        "@id": "node/8373017784",
+        "access": "yes",
+        "fee": "no",
+        "loc_name": "grutta u giurnale",
+        "name": "grotta del Cernaro",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9302717,
+          37.8061078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8557793785",
+      "properties": {
+        "@id": "node/8557793785",
+        "access": "yes",
+        "name": "Grotta di Monte Santa Maria",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0010868,
+          37.8255048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8557851415",
+      "properties": {
+        "@id": "node/8557851415",
+        "access": "yes",
+        "description": "Sviluppo: 70 mt complessivi. Esplorazione: Facilmente raggiungibile e visitabile con solo luci e casco. Rilevata da Dario e Paolo Teri (il 10.3.2021).",
+        "name": "Grotta del Nano",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9790262,
+          37.8231972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8559103318",
+      "properties": {
+        "@id": "node/8559103318",
+        "access": "yes",
+        "description": "La grotta Ypsilon è una piccola, ma affascinante, cavità sulle lave della Sciara del Follone (er. 1614/24) lungo il Sentiero Sciatori Direttissima. Sviluppo 15 mt. circa. Rilevata da Dario Teri e Paolo Teri (il 22.10.2019).",
+        "name": "Grotta Ypsilon",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0078188,
+          37.8063998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561082178",
+      "properties": {
+        "@id": "node/8561082178",
+        "access": "yes",
+        "description": "Grotta della Luce QUOTA:2175 mt | Sviluppo: Circa 40 mt complessivi. Esplorazione: Necessaria una scaletta. Rilevata da Dario Teri, Paolo Teri, Paolo Pennisi, Ennio Zappalà, Sebastiano Mirici (il 12.11.2020)",
+        "name": "Grotta della Luce",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0063567,
+          37.8025486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561087744",
+      "properties": {
+        "@id": "node/8561087744",
+        "access": "yes",
+        "description": "Grotta Teri | Sviluppo: Circa 200 mt complessivi. \\\\ Esplorazione: Facilmente visitabile con solo casco e luci. \\\\ Rilevata da Dario e Paolo Teri (il 29.10.2020)",
+        "name": "Grotta Teri",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9956249,
+          37.7837163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561122177",
+      "properties": {
+        "@id": "node/8561122177",
+        "access": "yes",
+        "description": "Grotta Damiano QUOTA:2190 mt Sviluppo: Circa 60/70 mt complessivi. Esplorazione: Facilmente visitabile con solo casco e luci. Rilevata da Dario Teri con P.Teri, M.Galasso, A.Scaramelli, E.Zappalà (il 5.11.2020)",
+        "name": "Grotta Damiano",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9670272,
+          37.7609523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561126990",
+      "properties": {
+        "@id": "node/8561126990",
+        "access": "yes",
+        "description": "Grotta Piera e Riccardo. Sviluppo: >100 mt complessivi. Facilmente visitabile con solo casco e luci. Rilevata da Paolo Teri (il 5.11.2020)",
+        "name": "Grotta Piera & Riccardo",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9974337,
+          37.7766541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561132439",
+      "properties": {
+        "@id": "node/8561132439",
+        "access": "yes",
+        "description": "Pozzo 1610 - QUOTA:1930 mt. Sviluppo: <20 mt circa complessivi. Esplorazione: ATTENZIONE, visitabile solo con attrezzatura speleo, corda o scaletta da 10 mt. Rilevata da Dario & Paolo Teri (il 12.12.2019)",
+        "name": "Abisso eruzione 1610",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9629697,
+          37.7175414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561154349",
+      "properties": {
+        "@id": "node/8561154349",
+        "access": "yes",
+        "description": "Grotta Lava Cube QUOTA:1165 mt. Sviluppo: circa 25mt. Esplorazione: visitabile con solo casco e luci. Rilevata da Dario Teri e Paolo Teri (il 12.02.2021)",
+        "name": "Grotta Lava Cube",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0048234,
+          37.662481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561160185",
+      "properties": {
+        "@id": "node/8561160185",
+        "access": "yes",
+        "description": "Grotta dell'Inghiottitoio QUOTA:2575 mt  \\\\ Sviluppo: <10 mt circa complessivi. Pozzo! Esplorazione solo con scaletta o attrezzatura speleo",
+        "name": "Grotta dell'inghiottitoio",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9973827,
+          37.7816795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561167338",
+      "properties": {
+        "@id": "node/8561167338",
+        "access": "yes",
+        "description": "Grotta Cecilia Superiore QUOTA:1990 mt.   Sviluppo: <70 mt circa complessivi. Esplorazione: Facilmente raggiungibile e visitabile con solo luci e casco. Rilevata da Dario & Damiano Teri (il 19.07.2019)",
+        "name": "Grotta Cecilia Superiore",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9650303,
+          37.7186607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561190869",
+      "properties": {
+        "@id": "node/8561190869",
+        "description": "Grotta Cecilia inferiore QUOTA:1950 Sviluppo: <30 mt complessivi.  Esplorazione: Facilmente raggiungibile e visitabile con solo luci e casco. Rilevata da Dario & Damiano Teri (il 02.07.2019)",
+        "name": "Grotta Cecilia Inferiore",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9635497,
+          37.7181049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561191416",
+      "properties": {
+        "@id": "node/8561191416",
+        "access": "yes",
+        "description": "Grotta della Mannera QUOTA:1245 mt.  Sviluppo: 35mt circa complessivi.  Esplorazione: Facilmente raggiungibile e visitabile con solo luci e casco. Rilevata da Dario Teri (il 11.2.2020)",
+        "name": "Grotta della Mannera",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8978444,
+          37.7197932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561194103",
+      "properties": {
+        "@id": "node/8561194103",
+        "access": "yes",
+        "description": "Grotta Cecilia Mediana - mtSviluppo: <15 mt complessivi. Esplorazione: Facilmente raggiungibile e visitabile con solo luci e casco. \\\\ Rilevata da Dario & Damiano Teri (il 02.07.2019)",
+        "name": "Grotta Cecilia Mediana",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9650437,
+          37.7185144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561197427",
+      "properties": {
+        "@id": "node/8561197427",
+        "access": "yes",
+        "description": "Grotta Carlotta QUOTA:1855 mt Sviluppo: Circa 70 mt complessivi.  Esplorazione: Facilmente visitabile con solo casco e luci. Rilevata da Dario e Paolo Teri (il 13.1.2021)",
+        "name": "Grotta Carlotta",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9689743,
+          37.805618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561215769",
+      "properties": {
+        "@id": "node/8561215769",
+        "access": "yes",
+        "description": "Grotta dell’illusionista QUOTA:2625 mt \\\\ Sviluppo: Circa 20 mt complessivi. Esplorazione: Facilmente visitabile con solo casco e luci. Una corda per maggiore sicurezza. Rilevata da Dario Teri - Paolo Teri - F. La Carrubba - G. Martinico (il 5.11.2020)",
+        "name": "Grotta dell'Illusionista",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9972793,
+          37.7788995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561225534",
+      "properties": {
+        "@id": "node/8561225534",
+        "access": "yes",
+        "description": "Grotta Abisso del 1651 QUOTA:2355 mt \\\\ Sviluppo: Circa 30 mt complessivi.  Esplorazione: Solo con materiale speleologico, scala o corde, casco e luci.  Rilevata da Dario Teri con P.Teri, M.Galasso (il 5.11.2020)",
+        "name": "Abisso er.1651",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9706272,
+          37.7607973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8561715779",
+      "properties": {
+        "@id": "node/8561715779",
+        "access": "yes",
+        "description": "Grotta della Sciara di Monte Turchio - Sviluppo: <40mt. Esplorazione: Facilmente raggiungibile e visitabile con solo luci e casco. Rilevata da Dario e Dmiano Teri (il 02.10.2020)",
+        "ele": "-1",
+        "name": "Grotta della Sciara di Monte Turchio",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8768088,
+          37.7159202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8562918707",
+      "properties": {
+        "@id": "node/8562918707",
+        "access": "yes",
+        "description": "Grotta / Niviera di Piano Ellera QUOTA:1040 mt Sviluppo: 70 mt complessivi. Esplorazione: Facilmente raggiungibile e visitabile con solo luci e casco. Rilevata da Dario Teri (il 7.10.2018)",
+        "name": "Niviera di Piano Ellera - Entrata",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0139747,
+          37.6514087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8562938034",
+      "properties": {
+        "@id": "node/8562938034",
+        "access": "yes",
+        "description": "Grotta della Divina Provvidenza QUOTA:2080 mt  Sviluppo: <20mt. In fase di verifica. Esplorazione: Facilmente visitabile con solo casco e luci. Rilevata da Dario Teri e Paolo Teri (il 13.1.2021)",
+        "name": "Grotta della Divina Provvidenza",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9844463,
+          37.8031629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8562944667",
+      "properties": {
+        "@id": "node/8562944667",
+        "access": "yes",
+        "description": "Grotta Timparossa (Niviera?) QUOTA:2020 mt  Sviluppo: circa 12mt.  Esplorazione: visitabile con solo casco e luci. \\\\ Rilevata da Dario Teri e Damiano Teri (il 13.10.2019)",
+        "name": "Grotta di Timparossa",
+        "natural": "cave_entrance",
+        "source:zoomlevel": "23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0163173,
+          37.8075719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8562965877",
+      "properties": {
+        "@id": "node/8562965877",
+        "access": "yes",
+        "description": "Grotta Vanedda QUOTA: 1280 mt Sviluppo: circa 12mt. Esplorazione: visitabile con solo casco e luci.  Rilevata da Dario Teri e Damiano Teri (il 27.12.2019)",
+        "name": "Grotta Vanedda",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0596824,
+          37.6914758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8562984876",
+      "properties": {
+        "@id": "node/8562984876",
+        "access": "yes",
+        "description": "Grotta dei Cunicoli.  Sviluppo: +200 circa complessivi. Esplorazione: Facilmente raggiungibile e visitabile con solo luci e casco. Rilevata da Dario e Paolo Teri (il 23.3.2021)",
+        "ele": "-1",
+        "name": "Grotta dei Cunicoli",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0607641,
+          37.6888965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8562989281",
+      "properties": {
+        "@id": "node/8562989281",
+        "access": "yes",
+        "description": "Grotta del Blister. Sviluppo: ND. Esplorazione: Facilmente raggiungibile e visitabile con solo luci e casco.  Rilevata da Dario e Paolo Teri (il 23.3.2021)",
+        "ele": "-1",
+        "name": "Grotta del Blister",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0603917,
+          37.6890735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8562991679",
+      "properties": {
+        "@id": "node/8562991679",
+        "access": "yes",
+        "description": "Grotta Spiderman. Sviluppo: +200 mt complessivi. Esplorazione: Facilmente raggiungibile e visitabile con solo luci e casco. Rilevata da Paolo Teri (il 1.12.2020)",
+        "ele": "-2",
+        "name": "Grotta Spiderman",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0599551,
+          37.6889053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8563006608",
+      "properties": {
+        "@id": "node/8563006608",
+        "description": "Grotta di Poggio La Caccia Superiore. Sviluppo: < 35 mt complessivi. Esplorazione: Facilmente visitabile con solo casco e luci. Già nota. Censita con nome identificativo della zona da Dario Teri, Paolo Teri, Marco Galasso (il 5.11.2020)",
+        "name": "Grotta di Poggio La Caccia Superiore",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9592468,
+          37.7496848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8563010733",
+      "properties": {
+        "@id": "node/8563010733",
+        "access": "yes",
+        "description": "Grotta di Poggio La Caccia Inferiore. Sviluppo: < 15 mt complessivi. Esplorazione: Facilmente visitabile con solo casco e luci. Già nota. Censita con nome identificativo della zona da Dario Teri, Paolo Teri, Marco Galasso (il 5.11.2020)",
+        "name": "Grotta di Poggio La Caccia inferiore",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9582463,
+          37.7499647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8565454505",
+      "properties": {
+        "@id": "node/8565454505",
+        "access": "yes",
+        "description": "Grotta Donnavita - QUOTA:1750mt \\\\ Sviluppo: Indefinibile  Esplorazione: visitabile con solo casco e luci. Rilevata da Dario Teri, Paolo Teri, Piera D’arrigo (il 3.11.18)",
+        "name": "Grotta Donnavita",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.032645,
+          37.8175699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8565512158",
+      "properties": {
+        "@id": "node/8565512158",
+        "access": "yes",
+        "description": "Grotta Camilleri - QUOTA:1640 mt \\\\  Sviluppo: <20 mt complessivi. Esplorazione: Facilmente raggiungibile e visitabile con solo luci e casco. Rilevata da Dario & Damiano Teri (il 19.07.2019)",
+        "name": "Grotta Laser Cave 1",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9359144,
+          37.7203345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8565519118",
+      "properties": {
+        "@id": "node/8565519118",
+        "description": "Grotta du Scifu - Sviluppo: <15mt Esplorazione: visitabile con solo casco e luci. Rilevata da Dario Teri, Paolo Teri, Piera D’arrigo (il 3.11.2018)",
+        "name": "Grotta du Scifu",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0316764,
+          37.8144537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8614003778",
+      "properties": {
+        "@id": "node/8614003778",
+        "access": "yes",
+        "description": "Si tratta di una lunga frattura di alcuni km",
+        "name": "Grotte Frattura 1764-5",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9574742,
+          37.7966177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8632645767",
+      "properties": {
+        "@id": "node/8632645767",
+        "access": "yes",
+        "description": "Grotta rilevata il 15.4.2021 da Paolo Teri",
+        "name": "Grotta Paolino",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0423285,
+          37.6957802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8632699029",
+      "properties": {
+        "@id": "node/8632699029",
+        "description": "Si tratta di una grotta di modeste dimensioni, con un ingresso a pozzo accessibile. Rilevata da Dario & Paolo Teri il 15.4.2021",
+        "name": "Grotta del Nido",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0446958,
+          37.6937041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8632699221",
+      "properties": {
+        "@id": "node/8632699221",
+        "access": "yes",
+        "description": "Grotta molto ampia, con modesto sviluppo. Rilevata da Dario & Paolo Teri il 15.4.2021",
+        "name": "Grotta dei Sognatori",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0548663,
+          37.692959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8632721421",
+      "properties": {
+        "@id": "node/8632721421",
+        "access": "yes",
+        "description": "Grotta di circa 40/50 metri di sviluppo, su un canale stretto. Rilevata da Dario & Paolo Teri il 15.4.2021 ma già nota per la presenza di un paletto di ferro all'ingresso, forse per delimitare i confini comunali",
+        "name": "Grotta del Paletto",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0433262,
+          37.6947638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8656196257",
+      "properties": {
+        "@id": "node/8656196257",
+        "access": "yes",
+        "description": "Grotta di un centiniaio di metri venuta alla luce con le opere edili dela casudda presente",
+        "name": "Grotta di Monte Intraleo sup.",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9107721,
+          37.7211398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8677553357",
+      "properties": {
+        "@id": "node/8677553357",
+        "access": "yes",
+        "description": "rilevata da Darioe paoloTeri il 27.04.2021",
+        "name": "Grotta della Volpe",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0099071,
+          37.6853974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8680034506",
+      "properties": {
+        "@id": "node/8680034506",
+        "description": "Piccola grotta di 12 mt rilevata da Dario e Paolo Teri sulle lave 1892 caratterizzata dalla presenza di rifiuti provenienti dal Rif. Sapienza",
+        "name": "Grotta Garbage",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0086496,
+          37.6865752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8680084157",
+      "properties": {
+        "@id": "node/8680084157",
+        "description": "Grotta rilevata da Dario e Paolo Teri il 27.4.2021",
+        "name": "Grotta dei Penitenti",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0138717,
+          37.6840555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8691073286",
+      "properties": {
+        "@id": "node/8691073286",
+        "name": "Grotta QuattroMani",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0085387,
+          37.6856315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8725263677",
+      "properties": {
+        "@id": "node/8725263677",
+        "access": "yes",
+        "description": "Grotta rilevata da Dario E Paolo Teri il 11.5.2021",
+        "name": "Grotta Petra o Munti",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9910883,
+          37.7754923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8725291518",
+      "properties": {
+        "@id": "node/8725291518",
+        "access": "yes",
+        "description": "Grotta rilevata da Dario e Paolo Teri il 11.5.2021",
+        "name": "Grotta del Signore",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9805404,
+          37.7790734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8787274744",
+      "properties": {
+        "@id": "node/8787274744",
+        "description": "Grotta di circa 40 metri di sviluppo rilevata da Dario & Paolo Teri il 27.5.2021",
+        "name": "Grotta del Sofà",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9760676,
+          37.7891219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8787287573",
+      "properties": {
+        "@id": "node/8787287573",
+        "description": "Grotta a pozzo, di 15 mt, con presenza di ghiaccio e neve all'interno. Rilevata da Dario e Paolo Teri il 27.5.2021",
+        "name": "Grotta di Gravità Permanente",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9804441,
+          37.7835476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8863374909",
+      "properties": {
+        "@id": "node/8863374909",
+        "description": "Si tratta di un canale di scorrimento lavico con annessa grotticella di 20 mt di sviluppo. La forma del canale ricorda una curva di sciatore. In ricordo del freerider etneo Alfio Fragalà",
+        "name": "Grotta Fragalà",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9825805,
+          37.7910623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8863377862",
+      "properties": {
+        "@id": "node/8863377862",
+        "description": "Visitata e inserita da Dario Teri il 24 Giu 2021",
+        "name": "Grotta Amazzonia",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9368573,
+          37.7654474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8863394747",
+      "properties": {
+        "@id": "node/8863394747",
+        "description": "Grotta dedicata a Roberto Bellissimo. Su 2 livelli. Circa 50 metri di sviluppo",
+        "name": "Grotta Bellissimo",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9846337,
+          37.7971861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8863414460",
+      "properties": {
+        "@id": "node/8863414460",
+        "description": "Grotta che si snoda su più diramazioni, alcune anguste, complessivamente di circa 100 mt di sviluppo. Dedicata allo sciatore e scalatore Cala Cimenti, deceduto in valanga nella primavera 2021",
+        "name": "Grotta Cala Cimenti",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9833211,
+          37.7966927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8863434958",
+      "properties": {
+        "@id": "node/8863434958",
+        "name": "Grotta Effimera",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0576684,
+          37.6951341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8874101314",
+      "properties": {
+        "@id": "node/8874101314",
+        "access": "private",
+        "name": "grotta Lanzafame",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9005287,
+          37.6394015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8875727445",
+      "properties": {
+        "@id": "node/8875727445",
+        "ele": "1531",
+        "fee": "yes",
+        "name": "Grotta Cocci I Piru",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9256146,
+          37.7674746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9140545222",
+      "properties": {
+        "@id": "node/9140545222",
+        "name": "Grotta delle Cugnatedde",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9686385,
+          37.8053293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9143230633",
+      "properties": {
+        "@id": "node/9143230633",
+        "name": "Grotta Mezzaluna",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9381,
+          37.7497885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9248550609",
+      "properties": {
+        "@id": "node/9248550609",
+        "name": "Grotta Giovanni Tringali",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0442605,
+          37.6805341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9248560028",
+      "properties": {
+        "@id": "node/9248560028",
+        "ele": "1838",
+        "name": "Grotta Tsunami",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9523918,
+          37.7254576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9248631748",
+      "properties": {
+        "@id": "node/9248631748",
+        "fee": "no",
+        "name": "Grotta del Fanciullo",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0746218,
+          37.7593984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9249080742",
+      "properties": {
+        "@id": "node/9249080742",
+        "fee": "no",
+        "name": "Grotta di Sanareddu",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0733381,
+          37.7596901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9249080851",
+      "properties": {
+        "@id": "node/9249080851",
+        "name": "Grotta OttantOtto",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0868508,
+          37.7860948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9249711820",
+      "properties": {
+        "@id": "node/9249711820",
+        "name": "Grotta Scigliano",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9940572,
+          37.7913967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9249725001",
+      "properties": {
+        "@id": "node/9249725001",
+        "name": "Grotta StarTrek",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9808096,
+          37.8218644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9249736294",
+      "properties": {
+        "@id": "node/9249736294",
+        "name": "Grotta Faggio Superiore",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9800478,
+          37.819771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9267822704",
+      "properties": {
+        "@id": "node/9267822704",
+        "ele": "1774.7",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9518132,
+          37.7725169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9268014927",
+      "properties": {
+        "@id": "node/9268014927",
+        "ele": "1335.4",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8924291,
+          37.7490177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9268014948",
+      "properties": {
+        "@id": "node/9268014948",
+        "ele": "1482.0",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9123096,
+          37.7553883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9269922149",
+      "properties": {
+        "@id": "node/9269922149",
+        "ele": "1581.9",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0666171,
+          37.7516771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9282555270",
+      "properties": {
+        "@id": "node/9282555270",
+        "ele": "1718.7",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.947527,
+          37.7626321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9282555271",
+      "properties": {
+        "@id": "node/9282555271",
+        "ele": "1583.2",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9282688,
+          37.7656939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9282555287",
+      "properties": {
+        "@id": "node/9282555287",
+        "ele": "1558.3",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9193585,
+          37.7564402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9282555304",
+      "properties": {
+        "@id": "node/9282555304",
+        "ele": "1245.7",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8692119,
+          37.734705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9282558221",
+      "properties": {
+        "@id": "node/9282558221",
+        "ele": "1235.5",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8907232,
+          37.7287144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9282558222",
+      "properties": {
+        "@id": "node/9282558222",
+        "ele": "1225.5",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8838246,
+          37.7321128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9285078734",
+      "properties": {
+        "@id": "node/9285078734",
+        "name": "Grotta Cacciatore 2",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0119659,
+          37.8025682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9285108595",
+      "properties": {
+        "@id": "node/9285108595",
+        "name": "Grotta Cacciatore 1",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0114805,
+          37.8027505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9287032694",
+      "properties": {
+        "@id": "node/9287032694",
+        "name": "Grotta De Fiore",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9250905,
+          37.7425222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9696173013",
+      "properties": {
+        "@id": "node/9696173013",
+        "ele": "3000",
+        "name": "Grotta 3000",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0054615,
+          37.7538685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9719686288",
+      "properties": {
+        "@id": "node/9719686288",
+        "description": "Rilevata da D.Teri il 5.5.2022",
+        "name": "Grotta Tifeo",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0315891,
+          37.7494059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9719697470",
+      "properties": {
+        "@id": "node/9719697470",
+        "description": "Rilevata il 5.5.2022 (D.Teri)",
+        "name": "Grotta Tifeo 2",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0316277,
+          37.7490106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9719703403",
+      "properties": {
+        "@id": "node/9719703403",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0289305,
+          37.7501049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10103773194",
+      "properties": {
+        "@id": "node/10103773194",
+        "name": "Grotta del Muschio",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9894214,
+          37.768671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10103796004",
+      "properties": {
+        "@id": "node/10103796004",
+        "name": "Grotte VdB-1 (115m)",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0291226,
+          37.7169732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10103805094",
+      "properties": {
+        "@id": "node/10103805094",
+        "name": "Grotta dell'Hornito",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0119527,
+          37.8004427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10103841177",
+      "properties": {
+        "@id": "node/10103841177",
+        "name": "Grotta VdB-5 (10m)",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.04052,
+          37.7184599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10103842638",
+      "properties": {
+        "@id": "node/10103842638",
+        "name": "Grotta dei Ventricoli",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.990475,
+          37.7688864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10103894030",
+      "properties": {
+        "@id": "node/10103894030",
+        "name": "Grottedda",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.00859,
+          37.7980772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10104304426",
+      "properties": {
+        "@id": "node/10104304426",
+        "name": "Grotta VdB-3 (20m)",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0369555,
+          37.7228153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10104340628",
+      "properties": {
+        "@id": "node/10104340628",
+        "name": "Grotta delle Piramidi",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0402511,
+          37.7220214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10104348830",
+      "properties": {
+        "@id": "node/10104348830",
+        "name": "Grotta VdB-2 (83m)",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0300958,
+          37.7204266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10104393286",
+      "properties": {
+        "@id": "node/10104393286",
+        "name": "Grotta VdB-4 (8m)",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0376529,
+          37.7228323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10104396450",
+      "properties": {
+        "@id": "node/10104396450",
+        "name": "Skylight",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0323155,
+          37.7221532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10104402081",
+      "properties": {
+        "@id": "node/10104402081",
+        "name": "Grotta GGC 6-96",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0396321,
+          37.7136654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10104446556",
+      "properties": {
+        "@id": "node/10104446556",
+        "name": "Grotta",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0247026,
+          37.6713814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10160156439",
+      "properties": {
+        "@id": "node/10160156439",
+        "name": "Grotta Frattura 1911 Inf",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0419118,
+          37.810709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10160156440",
+      "properties": {
+        "@id": "node/10160156440",
+        "name": "Grotta Ottobre Rosso",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0405428,
+          37.8108887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10160156441",
+      "properties": {
+        "@id": "node/10160156441",
+        "name": "Grotta Bianca",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0404784,
+          37.810275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10160156442",
+      "properties": {
+        "@id": "node/10160156442",
+        "name": "Grotta Frattura 1911 Sup",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0395043,
+          37.8095427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10169411320",
+      "properties": {
+        "@id": "node/10169411320",
+        "name": "Grotta dei Cocci",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0366609,
+          37.7135331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10177600591",
+      "properties": {
+        "@id": "node/10177600591",
+        "name": "Grotta del Vento",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9887054,
+          37.8127217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10180089038",
+      "properties": {
+        "@id": "node/10180089038",
+        "name": "Grotta Piero Angela",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9893556,
+          37.8128285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10180121846",
+      "properties": {
+        "@id": "node/10180121846",
+        "name": "Grotta dei Tunnell",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9915969,
+          37.8133422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10576756642",
+      "properties": {
+        "@id": "node/10576756642",
+        "name": "Uscita Ellera",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0139055,
+          37.6515485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10576756643",
+      "properties": {
+        "@id": "node/10576756643",
+        "name": "Pozzo verticale",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0138008,
+          37.6516241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10796640601",
+      "properties": {
+        "@id": "node/10796640601",
+        "name": "Grotta 2001",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9963392,
+          37.6914215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10835673028",
+      "properties": {
+        "@id": "node/10835673028",
+        "name": "Grotta delle Coccinelle",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.991945,
+          37.7991867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10836414716",
+      "properties": {
+        "@id": "node/10836414716",
+        "name": "Grotta",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9920169,
+          37.8000353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10859868133",
+      "properties": {
+        "@id": "node/10859868133",
+        "name": "Grotta delle Mensole",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9863228,
+          37.8150228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10859881406",
+      "properties": {
+        "@id": "node/10859881406",
+        "name": "Grotticelle",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9906719,
+          37.8138523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10937996908",
+      "properties": {
+        "@id": "node/10937996908",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0720459,
+          37.7715342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11198456913",
+      "properties": {
+        "@id": "node/11198456913",
+        "name": "Grotte del Ragno 1 e 2",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.062238,
+          37.783381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11198471449",
+      "properties": {
+        "@id": "node/11198471449",
+        "name": "Grotta Uccellatore",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0723917,
+          37.7838413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11278814054",
+      "properties": {
+        "@id": "node/11278814054",
+        "name": "Grotta degli Inglesi",
+        "natural": "cave_entrance",
+        "tourism": "attraction"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0087435,
+          37.8218948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11278825160",
+      "properties": {
+        "@id": "node/11278825160",
+        "name": "Abisso di TimpaRossa",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0257643,
+          37.8171724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11284706518",
+      "properties": {
+        "@id": "node/11284706518",
+        "name": "Grotta di Monte Capre 1",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9462759,
+          37.7395752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11284827677",
+      "properties": {
+        "@id": "node/11284827677",
+        "name": "Grotta di Monte Capre 2",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9466729,
+          37.7394021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11431661311",
+      "properties": {
+        "@id": "node/11431661311",
+        "access": "yes",
+        "ele": "980",
+        "name": "Grotta del Minicucco",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9410132,
+          37.6546031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11459956076",
+      "properties": {
+        "@id": "node/11459956076",
+        "ele": "1490",
+        "name": "Grotta Dagala Longa",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.05991,
+          37.7282639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11459962809",
+      "properties": {
+        "@id": "node/11459962809",
+        "name": "Grotta della Monaca",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0645084,
+          37.7283781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11459967530",
+      "properties": {
+        "@id": "node/11459967530",
+        "ele": "1510 mt",
+        "name": "Grotta Nino Cristaudo",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0580738,
+          37.7288894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11483897086",
+      "properties": {
+        "@id": "node/11483897086",
+        "name": "Grotta 10 mt",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.009149,
+          37.6908366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11483902384",
+      "properties": {
+        "@id": "node/11483902384",
+        "name": "Grotta Monte Nero del Bosco",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0086372,
+          37.6899581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11483902385",
+      "properties": {
+        "@id": "node/11483902385",
+        "name": "Grotte",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.01149,
+          37.6896208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11483905251",
+      "properties": {
+        "@id": "node/11483905251",
+        "ele": "2110",
+        "name": "Grotta Panoramica",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0179793,
+          37.7081602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11488995715",
+      "properties": {
+        "@id": "node/11488995715",
+        "name": "Grotta",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0130779,
+          37.6883776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11687265552",
+      "properties": {
+        "@id": "node/11687265552",
+        "ele": "810",
+        "name": "Grotta Malaterra I e  II",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.935741,
+          37.6401004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11741277228",
+      "properties": {
+        "@id": "node/11741277228",
+        "access": "yes",
+        "fee": "no",
+        "name": "Grotta delle Ginestre",
+        "natural": "cave_entrance",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8867133,
+          37.7477624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11780229616",
+      "properties": {
+        "@id": "node/11780229616",
+        "name": "Abisso monte nero II",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0334037,
+          37.8066004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12101841134",
+      "properties": {
+        "@id": "node/12101841134",
+        "access": "yes",
+        "direction": "45",
+        "ele": "2351m",
+        "fee": "no",
+        "name": "Grotta Greco",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0129152,
+          37.7916254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176146437",
+      "properties": {
+        "@id": "node/12176146437",
+        "name": "Grotta",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.997741,
+          37.8020211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12289673140",
+      "properties": {
+        "@id": "node/12289673140",
+        "name": "Grotta della Goccia",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9924953,
+          37.7974393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12291513101",
+      "properties": {
+        "@id": "node/12291513101",
+        "alt_name": "manlio",
+        "name": "pozzo delle anime",
+        "name:en": "well of souls",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9891292,
+          37.7955191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12291823401",
+      "properties": {
+        "@id": "node/12291823401",
+        "name": "enorme tumulo crollato",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.989538,
+          37.7953131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12444944873",
+      "properties": {
+        "@id": "node/12444944873",
+        "name": "Grotta della Cisterna",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0780182,
+          37.6639543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12683713575",
+      "properties": {
+        "@id": "node/12683713575",
+        "access": "yes",
+        "fee": "no",
+        "historic": "mine",
+        "length": "7",
+        "name": "Grotta dei Saraceni",
+        "natural": "cave_entrance",
+        "opening_hours": "24/7",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8486609,
+          37.8623335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12803473392",
+      "properties": {
+        "@id": "node/12803473392",
+        "name": "Grotta Petrisi",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.900486,
+          37.7803123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12803526518",
+      "properties": {
+        "@id": "node/12803526518",
+        "name": "Grotte dei Titani",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9002929,
+          37.7823614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12803532785",
+      "properties": {
+        "@id": "node/12803532785",
+        "name": "Grotta di Bronte",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8985913,
+          37.7841332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12823787910",
+      "properties": {
+        "@id": "node/12823787910",
+        "ele": "1473.3",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.008729,
+          37.6798386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13171890644",
+      "properties": {
+        "@id": "node/13171890644",
+        "name": "Grotta Romagna",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0034023,
+          37.7718957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13171913765",
+      "properties": {
+        "@id": "node/13171913765",
+        "name": "Grotta Piana",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0046447,
+          37.7739684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13391145695",
+      "properties": {
+        "@id": "node/13391145695",
+        "access": "yes",
+        "check_date": "2021-11-08",
+        "direction": "270",
+        "fee": "no",
+        "fixme": "Posizione da definire",
+        "name": "Grotta Etnaworld",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0351543,
+          37.6978313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13652235975",
+      "properties": {
+        "@id": "node/13652235975",
+        "fixme": "resurvey",
+        "name": "Grotta Scaramelli",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9062207,
+          37.6783753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13677303901",
+      "properties": {
+        "@id": "node/13677303901",
+        "name": "Mezzasciara Uscita piccola",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9628163,
+          37.6252169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13776029090",
+      "properties": {
+        "@id": "node/13776029090",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0751756,
+          37.8108121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13824083901",
+      "properties": {
+        "@id": "node/13824083901",
+        "name": "Ingresso grotta del coniglio",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0539308,
+          37.6996615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13958167671",
+      "properties": {
+        "@id": "node/13958167671",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1021215,
+          37.7914246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14240379594",
+      "properties": {
+        "@id": "node/14240379594",
+        "name": "Crateri Barbagallo",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.00028,
+          37.7349839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14240379595",
+      "properties": {
+        "@id": "node/14240379595",
+        "natural": "volcano",
+        "volcano:status": "extinct"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0006539,
+          37.7326515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14255716655",
+      "properties": {
+        "@id": "node/14255716655",
+        "access": "yes",
+        "ele": "3044",
+        "name": "Grotta 2025-08",
+        "natural": "cave_entrance",
+        "note": "Grotta topografata da Gaetano Giudice e Roberto Maugeri il 5 giugno 2026"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9895411,
+          37.7417659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14282989769",
+      "properties": {
+        "@id": "node/14282989769",
+        "name": "Grotta",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9682702,
+          37.6986814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14299309880",
+      "properties": {
+        "@id": "node/14299309880",
+        "access": "private",
+        "name": "Grotta 18-07-2001",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0040789,
+          37.6990864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14337540256",
+      "properties": {
+        "@id": "node/14337540256",
+        "name": "Grotta del Camenerio Sup.",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0134063,
+          37.7912441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14337677309",
+      "properties": {
+        "@id": "node/14337677309",
+        "name": "Grotta del Camenerio inf.",
+        "natural": "cave_entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0140203,
+          37.7913634
+        ]
+      }
+    }
+  ]
+}

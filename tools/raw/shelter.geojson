@@ -1,0 +1,3756 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-14T12:30:51Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/44177573",
+      "properties": {
+        "@id": "way/44177573",
+        "access": "yes",
+        "beds": "55",
+        "building": "yes",
+        "building:levels": "3",
+        "capacity": "58",
+        "drinking_water": "yes",
+        "ele": "1910",
+        "email": "info@rifugiosapienza.com",
+        "height": "9",
+        "internet_access": "yes",
+        "name": "Rifugio Giovannino Sapienza",
+        "opening_hours": "24/7",
+        "operator": "CAI Catania",
+        "phone": "+39 095 91 53 21",
+        "reservation": "yes",
+        "rooms": "25",
+        "source": "survey:CAI",
+        "stars": "3",
+        "survey:date": "2023-10-25",
+        "toilets": "yes",
+        "tourism": "hotel",
+        "website": "https://www.rifugiosapienza.com/",
+        "wheelchair": "limited",
+        "wikidata": "Q3935621",
+        "wikipedia": "it:Rifugio Giovannino Sapienza"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9981633,
+              37.7006636
+            ],
+            [
+              14.9981628,
+              37.7005024
+            ],
+            [
+              14.9985655,
+              37.7005016
+            ],
+            [
+              14.9985656,
+              37.7005378
+            ],
+            [
+              14.998566,
+              37.7006628
+            ],
+            [
+              14.9981633,
+              37.7006636
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/49273932",
+      "properties": {
+        "@id": "way/49273932",
+        "building": "yes",
+        "ele": "1350",
+        "name": "Rifugio Zampini",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9045898,
+              37.7313833
+            ],
+            [
+              14.9045735,
+              37.7312922
+            ],
+            [
+              14.9047521,
+              37.7312722
+            ],
+            [
+              14.9047684,
+              37.7313633
+            ],
+            [
+              14.9045898,
+              37.7313833
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52015122",
+      "properties": {
+        "@id": "way/52015122",
+        "access": "yes",
+        "amenity": "shelter",
+        "building": "hut",
+        "ele": "1450",
+        "fireplace": "yes",
+        "mattress": "no",
+        "name": "Bivacco Area Attrezzata Forestale Nave",
+        "reservation": "no",
+        "shelter_type": "basic_hut",
+        "shower": "no",
+        "source": "SITR",
+        "toilets": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9395047,
+              37.811097
+            ],
+            [
+              14.9394905,
+              37.8110477
+            ],
+            [
+              14.9396326,
+              37.8110221
+            ],
+            [
+              14.9396469,
+              37.8110714
+            ],
+            [
+              14.9395047,
+              37.811097
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52015123",
+      "properties": {
+        "@id": "way/52015123",
+        "access": "yes",
+        "alt_name": "Rifugio Monte La Nave",
+        "building": "cabin",
+        "ele": "1450",
+        "name": "Rifugio Case Nave",
+        "shelter_type": "basic_hut",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9397654,
+              37.8108064
+            ],
+            [
+              14.9396042,
+              37.8108929
+            ],
+            [
+              14.9395359,
+              37.8108136
+            ],
+            [
+              14.9396972,
+              37.810727
+            ],
+            [
+              14.9397654,
+              37.8108064
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52015124",
+      "properties": {
+        "@id": "way/52015124",
+        "mobile": "+39 3497854632",
+        "name": "Rifugio Giusa",
+        "note": "Rifugio gestito dalla Sezione CAI di Randazzo",
+        "tourism": "wilderness_hut",
+        "website": "https://mapcarta.com/N5297948350"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9340222,
+              37.8371514
+            ],
+            [
+              14.9340882,
+              37.8370907
+            ],
+            [
+              14.9342048,
+              37.8371698
+            ],
+            [
+              14.9341388,
+              37.8372304
+            ],
+            [
+              14.9340222,
+              37.8371514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52015707",
+      "properties": {
+        "@id": "way/52015707",
+        "access": "yes",
+        "building": "yes",
+        "building:levels": "2",
+        "ele": "1690",
+        "name": "Rifugio Ariel",
+        "smoking": "no",
+        "tourism": "alpine_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9716789,
+              37.6910051
+            ],
+            [
+              14.971586,
+              37.6909613
+            ],
+            [
+              14.9716848,
+              37.6908302
+            ],
+            [
+              14.9717776,
+              37.690874
+            ],
+            [
+              14.9716789,
+              37.6910051
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52017789",
+      "properties": {
+        "@id": "way/52017789",
+        "building": "yes",
+        "building:levels": "1",
+        "ele": "1167",
+        "name": "Rifugio Piano dei Grilli",
+        "operator": "A.S.C.D. Etna E Dintorni",
+        "source": "GPS",
+        "tourism": "wilderness_hut",
+        "website": "https://www.etnaedintorni.it/rifugio-piano-dei-grilli/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.8708074,
+              37.7458033
+            ],
+            [
+              14.8707917,
+              37.7457408
+            ],
+            [
+              14.8710334,
+              37.745703
+            ],
+            [
+              14.8710482,
+              37.7457623
+            ],
+            [
+              14.8709468,
+              37.7457782
+            ],
+            [
+              14.8709519,
+              37.7457986
+            ],
+            [
+              14.8708739,
+              37.7458108
+            ],
+            [
+              14.8708696,
+              37.7457936
+            ],
+            [
+              14.8708074,
+              37.7458033
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52017790",
+      "properties": {
+        "@id": "way/52017790",
+        "building": "yes",
+        "building:levels": "1",
+        "description": "bivacco chiuso",
+        "height": "2.5",
+        "name": "Rifugio Monte Ruvolo",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.8876764,
+              37.747444
+            ],
+            [
+              14.8876668,
+              37.7473659
+            ],
+            [
+              14.8877462,
+              37.7473598
+            ],
+            [
+              14.8877558,
+              37.7474379
+            ],
+            [
+              14.8876764,
+              37.747444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52023513",
+      "properties": {
+        "@id": "way/52023513",
+        "access": "yes",
+        "bin": "no",
+        "building": "yes",
+        "building:levels": "1",
+        "drinking_water": "no",
+        "ele": "1878",
+        "fireplace": "yes",
+        "internet_access": "no",
+        "mattress": "no",
+        "name": "Rifugio della Galvarina",
+        "reservation": "no",
+        "rooms": "1",
+        "shelter_type": "basic_hut",
+        "shower": "no",
+        "toilets": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9501429,
+              37.7329442
+            ],
+            [
+              14.9501898,
+              37.7328788
+            ],
+            [
+              14.9502022,
+              37.7328612
+            ],
+            [
+              14.950269,
+              37.7328911
+            ],
+            [
+              14.9502097,
+              37.7329741
+            ],
+            [
+              14.9501429,
+              37.7329442
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52028347",
+      "properties": {
+        "@id": "way/52028347",
+        "access": "yes",
+        "bin": "no",
+        "building": "yes",
+        "building:levels": "1",
+        "drinking_water": "no",
+        "ele": "1918",
+        "fireplace": "yes",
+        "internet_access": "no",
+        "mattress": "no",
+        "name": "Rifugio di Monte Palestra",
+        "reservation": "no",
+        "rooms": "1",
+        "shelter_type": "basic_hut",
+        "shower": "no",
+        "toilets": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9529734,
+              37.746121
+            ],
+            [
+              14.9530118,
+              37.7460277
+            ],
+            [
+              14.9530774,
+              37.7460445
+            ],
+            [
+              14.953039,
+              37.7461378
+            ],
+            [
+              14.9529734,
+              37.746121
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52028349",
+      "properties": {
+        "@id": "way/52028349",
+        "access": "yes",
+        "building": "yes",
+        "drinking_water": "no",
+        "ele": "1740",
+        "fireplace": "yes",
+        "mattress": "no",
+        "name": "Rifugio Monte Scavo",
+        "reservation": "no",
+        "shower": "no",
+        "toilets": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9503448,
+              37.7707492
+            ],
+            [
+              14.9504005,
+              37.7706675
+            ],
+            [
+              14.9504851,
+              37.7707035
+            ],
+            [
+              14.9504294,
+              37.7707852
+            ],
+            [
+              14.9503448,
+              37.7707492
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52028355",
+      "properties": {
+        "@id": "way/52028355",
+        "access": "permissive",
+        "building": "cabin",
+        "name": "Casermetta Monte Spagnolo",
+        "operator": "Corpo Carabinieri Forestali",
+        "shelter_type": "basic_hut",
+        "short_name": "Casermetta",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9619091,
+              37.8231166
+            ],
+            [
+              14.9619334,
+              37.8230123
+            ],
+            [
+              14.9621123,
+              37.8230383
+            ],
+            [
+              14.962088,
+              37.8231427
+            ],
+            [
+              14.9619091,
+              37.8231166
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52028363",
+      "properties": {
+        "@id": "way/52028363",
+        "access": "private",
+        "alt_name": "Rifugio Case Pirao",
+        "amenity": "shelter",
+        "building": "cabin",
+        "building:levels": "1",
+        "building:material": "stone",
+        "ele": "1139",
+        "loc_name": "Case Pirao",
+        "name": "Rifugio Pirao 1139 m",
+        "roof:shape": "gabled",
+        "shelter_type": "basic_hut",
+        "source": "SITR"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9875799,
+              37.8449841
+            ],
+            [
+              14.9875817,
+              37.8449274
+            ],
+            [
+              14.9876708,
+              37.8449292
+            ],
+            [
+              14.987669,
+              37.8449859
+            ],
+            [
+              14.9876169,
+              37.8449848
+            ],
+            [
+              14.9875799,
+              37.8449841
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52033066",
+      "properties": {
+        "@id": "way/52033066",
+        "amenity": "fountain",
+        "amenity_1": "BBQ",
+        "building": "yes",
+        "drinking_water": "no",
+        "ele": "1054",
+        "name": "Rifugio Forestale Pianobello",
+        "operator": "Azienda Foreste Demaniali Regione Siciliana",
+        "picnic_table": "yes",
+        "source": "SITR",
+        "tourism": "alpine_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0931963,
+              37.7262359
+            ],
+            [
+              15.0932171,
+              37.7261489
+            ],
+            [
+              15.0932889,
+              37.7261596
+            ],
+            [
+              15.0932682,
+              37.7262466
+            ],
+            [
+              15.0931963,
+              37.7262359
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52070390",
+      "properties": {
+        "@id": "way/52070390",
+        "access": "yes",
+        "alt_name": "Rifugio Giovanni Saletti",
+        "amenity": "shelter",
+        "building": "hut",
+        "drinking_water": "no",
+        "ele": "1380",
+        "fireplace": "yes",
+        "mattress": "no",
+        "name": "Bivacco forestale Giovanni Saletti",
+        "reservation": "no",
+        "shelter_type": "basic_hut",
+        "short_name": "Rifugio Saletti",
+        "shower": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9811669,
+              37.8322112
+            ],
+            [
+              14.9811749,
+              37.8321558
+            ],
+            [
+              14.9812543,
+              37.8321629
+            ],
+            [
+              14.9812464,
+              37.8322183
+            ],
+            [
+              14.9811669,
+              37.8322112
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52070391",
+      "properties": {
+        "@id": "way/52070391",
+        "amenity": "shelter",
+        "building": "hut",
+        "ele": "1380",
+        "fireplace": "no",
+        "note": "Stalla",
+        "shelter_type": "lean_to"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9811894,
+              37.8320058
+            ],
+            [
+              14.9813053,
+              37.8319324
+            ],
+            [
+              14.9813439,
+              37.8319704
+            ],
+            [
+              14.981228,
+              37.8320438
+            ],
+            [
+              14.9811894,
+              37.8320058
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52070396",
+      "properties": {
+        "@id": "way/52070396",
+        "access": "yes",
+        "building": "yes",
+        "drinking_water": "no",
+        "ele": "1630",
+        "fireplace": "yes",
+        "mattress": "no",
+        "name": "Rifugio Monte Santa Maria",
+        "reservation": "no",
+        "shower": "no",
+        "toilets": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9960831,
+              37.8228967
+            ],
+            [
+              14.9961288,
+              37.8228348
+            ],
+            [
+              14.9962073,
+              37.822871
+            ],
+            [
+              14.9961616,
+              37.8229329
+            ],
+            [
+              14.9960831,
+              37.8228967
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52070401",
+      "properties": {
+        "@id": "way/52070401",
+        "amenity": "shelter",
+        "building": "public",
+        "building:levels": "1",
+        "capacity": "4",
+        "description": "Lavori di ristrutturazione iniziati lo 01/10/2025 e completamento previsto per novembre 2025 (rifacimento pavimentazione).\nLegnaia sempre piena e stufa efficiente.\nDue letti a castello e tavolo per mangiare. No materassi.",
+        "drinking_water": "no",
+        "ele": "1840",
+        "fee": "no",
+        "fireplace": "yes",
+        "mattress": "no",
+        "name": "Rifugio Timparossa",
+        "reservation": "no",
+        "shelter_type": "basic_hut",
+        "shower": "no",
+        "toilets": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0237711,
+              37.8152587
+            ],
+            [
+              15.0237865,
+              37.8152214
+            ],
+            [
+              15.0238457,
+              37.8152367
+            ],
+            [
+              15.023865,
+              37.8152417
+            ],
+            [
+              15.0238496,
+              37.815279
+            ],
+            [
+              15.0237711,
+              37.8152587
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52070402",
+      "properties": {
+        "@id": "way/52070402",
+        "amenity": "shelter",
+        "building": "hut",
+        "drinking_water": "no",
+        "fee": "no",
+        "fireplace": "no",
+        "shelter_type": "basic_hut",
+        "shower": "no",
+        "toilets": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0237043,
+              37.8152768
+            ],
+            [
+              15.0237093,
+              37.8152628
+            ],
+            [
+              15.0237149,
+              37.815247
+            ],
+            [
+              15.0237247,
+              37.8152492
+            ],
+            [
+              15.0237511,
+              37.8152551
+            ],
+            [
+              15.0237405,
+              37.8152849
+            ],
+            [
+              15.0237043,
+              37.8152768
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52071451",
+      "properties": {
+        "@id": "way/52071451",
+        "amenity": "shelter",
+        "building": "yes",
+        "ele": "1560",
+        "name": "Rifugio Grotta delle Palombe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0278814,
+              37.8274447
+            ],
+            [
+              15.0278684,
+              37.8273806
+            ],
+            [
+              15.0280261,
+              37.8273606
+            ],
+            [
+              15.0280392,
+              37.8274247
+            ],
+            [
+              15.0278814,
+              37.8274447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52071457",
+      "properties": {
+        "@id": "way/52071457",
+        "building": "yes",
+        "ele": "1415",
+        "internet_access": "yes",
+        "name": "Rifugio Ragabo",
+        "smoking": "outside",
+        "tourism": "alpine_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0745956,
+              37.8080999
+            ],
+            [
+              15.0746153,
+              37.8080171
+            ],
+            [
+              15.0748141,
+              37.8080466
+            ],
+            [
+              15.0747944,
+              37.8081295
+            ],
+            [
+              15.0745956,
+              37.8080999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52071459",
+      "properties": {
+        "@id": "way/52071459",
+        "alt_name": "Rifugio Caserma Pitarrone;Rifugio Pitarrone",
+        "amenity": "shelter",
+        "building": "hut",
+        "description": "https://www.etnanatura.it/paginasentiero.php?nome=Rifugio_Pitarrone",
+        "ele": "1481",
+        "fireplace": "yes",
+        "name": "Caserma Pitarrone",
+        "office": "forestry",
+        "ref": "12",
+        "shelter_type": "basic_hut",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0640324,
+              37.8155574
+            ],
+            [
+              15.0641408,
+              37.815399
+            ],
+            [
+              15.0643207,
+              37.8154758
+            ],
+            [
+              15.0642123,
+              37.8156342
+            ],
+            [
+              15.0640324,
+              37.8155574
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52299135",
+      "properties": {
+        "@id": "way/52299135",
+        "access": "private",
+        "amenity": "shelter",
+        "building": "yes",
+        "drinking_water": "no",
+        "ele": "1795",
+        "fireplace": "yes",
+        "name": "Rifugio Santa Barbara",
+        "reservation": "no",
+        "shelter_type": "basic_hut",
+        "toilets:unisex": "yes",
+        "toilets:wheelchair": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9748896,
+              37.6987066
+            ],
+            [
+              14.9748896,
+              37.6986437
+            ],
+            [
+              14.975007,
+              37.6986437
+            ],
+            [
+              14.975007,
+              37.6987066
+            ],
+            [
+              14.9748896,
+              37.6987066
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52299136",
+      "properties": {
+        "@id": "way/52299136",
+        "access": "permissive",
+        "building": "yes",
+        "drinking_water": "no",
+        "ele": "1731",
+        "fireplace": "yes",
+        "internet_access": "no",
+        "name": "Rifugio Carpentieri",
+        "reservation": "yes",
+        "smoking": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9696991,
+              37.6990758
+            ],
+            [
+              14.96976,
+              37.698989
+            ],
+            [
+              14.9698377,
+              37.6990231
+            ],
+            [
+              14.9697769,
+              37.69911
+            ],
+            [
+              14.9696991,
+              37.6990758
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52299137",
+      "properties": {
+        "@id": "way/52299137",
+        "access": "permissive",
+        "building": "yes",
+        "drinking_water": "no",
+        "ele": "1710",
+        "name": "Rifugio Giacomini",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9675257,
+              37.69815
+            ],
+            [
+              14.9674691,
+              37.698107
+            ],
+            [
+              14.967582,
+              37.6980139
+            ],
+            [
+              14.9676386,
+              37.6980569
+            ],
+            [
+              14.9675257,
+              37.69815
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52733565",
+      "properties": {
+        "@id": "way/52733565",
+        "building": "yes",
+        "drinking_water": "no",
+        "ele": "1193",
+        "name": "Rifugio Monte Crisimo",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.1015153,
+              37.7969628
+            ],
+            [
+              15.1015342,
+              37.7969118
+            ],
+            [
+              15.1016703,
+              37.7969432
+            ],
+            [
+              15.1016514,
+              37.7969942
+            ],
+            [
+              15.1015153,
+              37.7969628
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/52733566",
+      "properties": {
+        "@id": "way/52733566",
+        "building": "yes",
+        "drinking_water": "no",
+        "int_name": "Caserma forestale Monte Crisimo",
+        "name": "Caserma forestale Monte Crisimo",
+        "source": "gps",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.101333,
+              37.7965075
+            ],
+            [
+              15.1013494,
+              37.7964168
+            ],
+            [
+              15.1014983,
+              37.7964378
+            ],
+            [
+              15.1014763,
+              37.7965173
+            ],
+            [
+              15.101333,
+              37.7965075
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/54146455",
+      "properties": {
+        "@id": "way/54146455",
+        "access": "permit",
+        "building": "yes",
+        "description": "trattasi di un magazzino forestale che ha anche le carattteristiche di un rifugio per il cui uso deve essere chiesto all'Ente Gestore, il rifugio sempre aperto è il rifugetto accanto",
+        "elevation": "1860 mslm",
+        "name": "Casa del Vescovo",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0246339,
+              37.6971908
+            ],
+            [
+              15.0246164,
+              37.6970986
+            ],
+            [
+              15.0248218,
+              37.6970743
+            ],
+            [
+              15.0248392,
+              37.6971665
+            ],
+            [
+              15.0246339,
+              37.6971908
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/54478317",
+      "properties": {
+        "@id": "way/54478317",
+        "alt_name": "Bivacco Trentasalme",
+        "building": "cabin",
+        "ele": "1213",
+        "name": "Rifugio Forestale Trentasalme",
+        "operator": "Azienda Foreste Demaniali Regione Siciliana",
+        "shelter_type": "basic_hut",
+        "tourism": "alpine_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9191912,
+              37.8131899
+            ],
+            [
+              14.9191843,
+              37.8132449
+            ],
+            [
+              14.9191118,
+              37.8132428
+            ],
+            [
+              14.9191018,
+              37.8133254
+            ],
+            [
+              14.9190484,
+              37.8133229
+            ],
+            [
+              14.9190596,
+              37.8131787
+            ],
+            [
+              14.9191912,
+              37.8131899
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/61120772",
+      "properties": {
+        "@id": "way/61120772",
+        "amenity": "shelter",
+        "ele": "1815",
+        "name": "ex-Rifugio Puchoz"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0350548,
+              37.7988002
+            ],
+            [
+              15.0350439,
+              37.7988484
+            ],
+            [
+              15.0349222,
+              37.7988313
+            ],
+            [
+              15.0349331,
+              37.798783
+            ],
+            [
+              15.0350548,
+              37.7988002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/61120774",
+      "properties": {
+        "@id": "way/61120774",
+        "building": "yes",
+        "ele": "1418",
+        "internet_access": "no",
+        "name": "Rifugio Brunek",
+        "tourism": "alpine_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0736713,
+              37.808372
+            ],
+            [
+              15.0735371,
+              37.8083664
+            ],
+            [
+              15.0735445,
+              37.8082543
+            ],
+            [
+              15.0736787,
+              37.8082599
+            ],
+            [
+              15.0736713,
+              37.808372
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/61120800",
+      "properties": {
+        "@id": "way/61120800",
+        "amenity": "shelter",
+        "ele": "2090",
+        "locked": "yes",
+        "name": "Rifugio Capanna Linguaglossa",
+        "operator": "Cai Linguaglossa",
+        "reservation": "yes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0233452,
+              37.7868521
+            ],
+            [
+              15.0234867,
+              37.7868786
+            ],
+            [
+              15.0234636,
+              37.7869599
+            ],
+            [
+              15.0233199,
+              37.7869326
+            ],
+            [
+              15.0233452,
+              37.7868521
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/77618364",
+      "properties": {
+        "@id": "way/77618364",
+        "building": "yes",
+        "drinking_water": "no",
+        "ele": "1148",
+        "internet_access": "no",
+        "name": "Rifugio Pietracannone",
+        "operator": "Parco dell'Etna",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0877751,
+              37.7475109
+            ],
+            [
+              15.0877518,
+              37.7474518
+            ],
+            [
+              15.0878002,
+              37.7474398
+            ],
+            [
+              15.0877421,
+              37.7472925
+            ],
+            [
+              15.0878359,
+              37.7472693
+            ],
+            [
+              15.0879174,
+              37.7474758
+            ],
+            [
+              15.0877751,
+              37.7475109
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/80361837",
+      "properties": {
+        "@id": "way/80361837",
+        "access": "yes",
+        "building": "yes",
+        "capacity": "30",
+        "drinking_water": "no",
+        "ele": "1730",
+        "email": "rifugiocitelli@katamail.com",
+        "name": "Rifugio Citelli",
+        "opening_hours": "24/7",
+        "operator": "CAI CATANIA",
+        "phone": "+39 095 930000",
+        "ref": "924600102",
+        "reservation": "yes",
+        "source": "survey:CAI",
+        "source:ref": "9246001",
+        "survey:date": "2023-10-25",
+        "toilets": "yes",
+        "tourism": "alpine_hut",
+        "website": "https://www.rifugiocitelli.it/",
+        "wikidata": "Q3935453",
+        "wikipedia": "it:Rifugio Citelli",
+        "winter_room": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0596306,
+              37.7650777
+            ],
+            [
+              15.0597468,
+              37.765113
+            ],
+            [
+              15.0596988,
+              37.7652117
+            ],
+            [
+              15.0595827,
+              37.7651764
+            ],
+            [
+              15.0596306,
+              37.7650777
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/81745795",
+      "properties": {
+        "@id": "way/81745795",
+        "building": "yes",
+        "name": "Madonna di Cassone",
+        "operator": "Santuario dei Santi Martiri Alfio, Filadelfo e Cirino",
+        "phone": "+39 095 7806502",
+        "tourism": "alpine_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0447082,
+              37.699122
+            ],
+            [
+              15.0448136,
+              37.6990369
+            ],
+            [
+              15.0450348,
+              37.6992085
+            ],
+            [
+              15.0449294,
+              37.6992935
+            ],
+            [
+              15.0447082,
+              37.699122
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/99168613",
+      "properties": {
+        "@id": "way/99168613",
+        "access": "permit",
+        "building": "yes",
+        "capacity": "20",
+        "ele": "1767",
+        "locked": "yes",
+        "name": "Rifugio Attilio Castrogiovanni",
+        "operator": "CAI Linguaglossa",
+        "phone": "+39 3495354987",
+        "reservation": "yes",
+        "short_name": "Rifugio Castrogiovanni",
+        "tourism": "wilderness_hut",
+        "wikimedia_commons": "File:Rifugio Castrogiovanni Attilio.jpg",
+        "winter_room": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0445884,
+              37.7814992
+            ],
+            [
+              15.0446624,
+              37.7813824
+            ],
+            [
+              15.0448046,
+              37.7814387
+            ],
+            [
+              15.0447306,
+              37.7815555
+            ],
+            [
+              15.0445884,
+              37.7814992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/99319700",
+      "properties": {
+        "@id": "way/99319700",
+        "building": "yes",
+        "drinking_water": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0731929,
+              37.8189895
+            ],
+            [
+              15.0732219,
+              37.8189426
+            ],
+            [
+              15.0732812,
+              37.8189655
+            ],
+            [
+              15.0732522,
+              37.8190124
+            ],
+            [
+              15.0731929,
+              37.8189895
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/141390025",
+      "properties": {
+        "@id": "way/141390025",
+        "access": "yes",
+        "amenity": "shelter",
+        "building": "yes",
+        "drinking_water": "no",
+        "ele": "1540",
+        "fireplace": "yes",
+        "name": "Casa Piano Mirio",
+        "reservation": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9489815,
+              37.6966417
+            ],
+            [
+              14.9489659,
+              37.6965624
+            ],
+            [
+              14.94915,
+              37.6965397
+            ],
+            [
+              14.9491572,
+              37.6965761
+            ],
+            [
+              14.9490422,
+              37.6965903
+            ],
+            [
+              14.9490507,
+              37.6966332
+            ],
+            [
+              14.9489815,
+              37.6966417
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/193959231",
+      "properties": {
+        "@id": "way/193959231",
+        "access": "private",
+        "building": "yes",
+        "description": "Magazzino chiuso dell'Azienda Foreste Demaniali http://pti.regione.sicilia.it/portal/page/portal/PIR_PORTALE/PIR_LaStrutturaRegionale/PIR_AssessoratoregionaledelleRisorseAgricoleeAlimentari/PIR_AzForesteDemaniali",
+        "ele": "1430",
+        "name": "Rifugio Monte Zappino (Ex Giarrita)",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.078715,
+              37.7644795
+            ],
+            [
+              15.0786465,
+              37.7644222
+            ],
+            [
+              15.0787203,
+              37.7643671
+            ],
+            [
+              15.0787887,
+              37.7644244
+            ],
+            [
+              15.078715,
+              37.7644795
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/195074129",
+      "properties": {
+        "@id": "way/195074129",
+        "amenity_1": "BBQ",
+        "building": "yes",
+        "drinking_water": "no",
+        "ele": "1177",
+        "fee": "no",
+        "name": "Bivacco Monte Caliatu",
+        "operator": "Azienda Foreste Demaniali Regione Siciliana",
+        "picnic_table": "yes",
+        "source": "SITR",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0872446,
+              37.736255
+            ],
+            [
+              15.087198,
+              37.7362132
+            ],
+            [
+              15.0872341,
+              37.736188
+            ],
+            [
+              15.0872807,
+              37.7362298
+            ],
+            [
+              15.0872446,
+              37.736255
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/217529416",
+      "properties": {
+        "@id": "way/217529416",
+        "ele": "1340",
+        "name": "Case Paternò Castello",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0781109,
+              37.7556973
+            ],
+            [
+              15.0782249,
+              37.755786
+            ],
+            [
+              15.0781762,
+              37.7558226
+            ],
+            [
+              15.0780663,
+              37.7557397
+            ],
+            [
+              15.0781109,
+              37.7556973
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/217749183",
+      "properties": {
+        "@id": "way/217749183",
+        "access": "yes",
+        "building": "yes",
+        "fireplace": "yes",
+        "reservation": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.969763,
+              37.6991615
+            ],
+            [
+              14.9697788,
+              37.6991186
+            ],
+            [
+              14.9698711,
+              37.6991398
+            ],
+            [
+              14.9698553,
+              37.6991827
+            ],
+            [
+              14.969763,
+              37.6991615
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/219106103",
+      "properties": {
+        "@id": "way/219106103",
+        "access": "permissive",
+        "building": "yes",
+        "ele": "1222",
+        "name": "Rifugio Case Pappalardo",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9059758,
+              37.7953546
+            ],
+            [
+              14.9061283,
+              37.7952207
+            ],
+            [
+              14.9061989,
+              37.7952744
+            ],
+            [
+              14.9060493,
+              37.7954061
+            ],
+            [
+              14.9059758,
+              37.7953546
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/249760822",
+      "properties": {
+        "@id": "way/249760822",
+        "access": "yes",
+        "amenity": "shelter",
+        "drinking_water": "no",
+        "ele": "1150",
+        "fee": "no",
+        "fireplace": "yes",
+        "name": "Capanna del Ghiro",
+        "reservation": "no",
+        "shelter_type": "basic_hut",
+        "shower": "no",
+        "source": "gps",
+        "toilets": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0774355,
+              37.709231
+            ],
+            [
+              15.0774648,
+              37.7092085
+            ],
+            [
+              15.0774937,
+              37.7092321
+            ],
+            [
+              15.0774644,
+              37.7092546
+            ],
+            [
+              15.0774355,
+              37.709231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/252282241",
+      "properties": {
+        "@id": "way/252282241",
+        "access": "permissive",
+        "building": "yes",
+        "drinking_water": "no",
+        "ele": "1338",
+        "name": "Rifugio Monte Grosso",
+        "operator": "Forestale",
+        "reservation": "required",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0082852,
+              37.6715505
+            ],
+            [
+              15.0083113,
+              37.6714933
+            ],
+            [
+              15.0084207,
+              37.6715245
+            ],
+            [
+              15.0083946,
+              37.6715818
+            ],
+            [
+              15.0082852,
+              37.6715505
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/252282246",
+      "properties": {
+        "@id": "way/252282246",
+        "access": "yes",
+        "building": "yes",
+        "ele": "1415",
+        "fee": "no",
+        "fireplace": "yes",
+        "name": "Rifugio Monte Gemmellaro",
+        "operator": "Azienda Forestale",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0090517,
+              37.6767052
+            ],
+            [
+              15.0090443,
+              37.6766743
+            ],
+            [
+              15.0090973,
+              37.6766664
+            ],
+            [
+              15.0091047,
+              37.6766973
+            ],
+            [
+              15.0090517,
+              37.6767052
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/252282262",
+      "properties": {
+        "@id": "way/252282262",
+        "access": "yes",
+        "amenity": "shelter",
+        "building": "yes",
+        "ele": "1265",
+        "name": "Rifugio Monte Concilio 1265 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.996518,
+              37.6670704
+            ],
+            [
+              14.9966521,
+              37.6670385
+            ],
+            [
+              14.9966793,
+              37.66711
+            ],
+            [
+              14.9965452,
+              37.6671419
+            ],
+            [
+              14.996518,
+              37.6670704
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/263625878",
+      "properties": {
+        "@id": "way/263625878",
+        "amenity": "shelter",
+        "ele": "1013",
+        "name": "Rifugio Monte Stornello"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.1191663,
+              37.793318
+            ],
+            [
+              15.1190868,
+              37.7933297
+            ],
+            [
+              15.1190318,
+              37.7930881
+            ],
+            [
+              15.1191115,
+              37.7930768
+            ],
+            [
+              15.1191663,
+              37.793318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/264088640",
+      "properties": {
+        "@id": "way/264088640",
+        "alt_name": "Cali Pirò",
+        "amenity": "shelter",
+        "building": "yes",
+        "name": "Nido d'Aquila",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.1110785,
+              37.7801325
+            ],
+            [
+              15.1111743,
+              37.7801067
+            ],
+            [
+              15.1112052,
+              37.7801784
+            ],
+            [
+              15.1111094,
+              37.7802042
+            ],
+            [
+              15.1110785,
+              37.7801325
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/282330920",
+      "properties": {
+        "@id": "way/282330920",
+        "access": "permissive",
+        "amenity": "shelter",
+        "drinking_water": "no",
+        "ele": "1510",
+        "fireplace": "yes",
+        "name": "Rifugio Falanca",
+        "shelter_type": "basic_hut",
+        "source": "gps"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9347727,
+              37.7074884
+            ],
+            [
+              14.9348822,
+              37.7074708
+            ],
+            [
+              14.9348966,
+              37.7075273
+            ],
+            [
+              14.9347871,
+              37.7075448
+            ],
+            [
+              14.9347727,
+              37.7074884
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/283004073",
+      "properties": {
+        "@id": "way/283004073",
+        "name": "Caserma Forestale",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9461692,
+              37.8591551
+            ],
+            [
+              14.9461393,
+              37.8590516
+            ],
+            [
+              14.9462086,
+              37.8590392
+            ],
+            [
+              14.9462384,
+              37.8591427
+            ],
+            [
+              14.9461692,
+              37.8591551
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/283005138",
+      "properties": {
+        "@id": "way/283005138",
+        "building": "yes",
+        "ele": "808",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9494355,
+              37.8680481
+            ],
+            [
+              14.949396,
+              37.868003
+            ],
+            [
+              14.9494989,
+              37.8679468
+            ],
+            [
+              14.9495384,
+              37.8679919
+            ],
+            [
+              14.9494355,
+              37.8680481
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/299961733",
+      "properties": {
+        "@id": "way/299961733",
+        "amenity": "shelter",
+        "drinking_water": "no",
+        "fireplace": "no",
+        "shelter_type": "lean_to"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0990085,
+              37.7792637
+            ],
+            [
+              15.099008,
+              37.7792317
+            ],
+            [
+              15.0990564,
+              37.7792312
+            ],
+            [
+              15.099057,
+              37.7792632
+            ],
+            [
+              15.0990085,
+              37.7792637
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/299961734",
+      "properties": {
+        "@id": "way/299961734",
+        "amenity": "shelter",
+        "ele": "1378",
+        "fireplace": "no",
+        "name": "Rifugio Serra Buffa",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0990697,
+              37.7790723
+            ],
+            [
+              15.0990635,
+              37.7790298
+            ],
+            [
+              15.0991089,
+              37.7790256
+            ],
+            [
+              15.0991152,
+              37.7790681
+            ],
+            [
+              15.0990697,
+              37.7790723
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/303588593",
+      "properties": {
+        "@id": "way/303588593",
+        "access": "yes",
+        "amenity": "shelter",
+        "drinking_water": "no",
+        "ele": "1540",
+        "fireplace": "yes",
+        "name": "Rifugio Milia",
+        "reservation": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.949948,
+              37.6958632
+            ],
+            [
+              14.9499231,
+              37.6958126
+            ],
+            [
+              14.9499865,
+              37.6957931
+            ],
+            [
+              14.9500113,
+              37.6958437
+            ],
+            [
+              14.949948,
+              37.6958632
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/315050041",
+      "properties": {
+        "@id": "way/315050041",
+        "building": "yes",
+        "ele": "1745",
+        "name": "Rifugio Forestale Monte Vetore",
+        "operator": "Azienda Foreste Demaniali Regione Siciliana",
+        "tourism": "alpine_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9859214,
+              37.6915983
+            ],
+            [
+              14.9859233,
+              37.6915419
+            ],
+            [
+              14.9860186,
+              37.6915438
+            ],
+            [
+              14.9860168,
+              37.6916003
+            ],
+            [
+              14.9859214,
+              37.6915983
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/365878541",
+      "properties": {
+        "@id": "way/365878541",
+        "amenity": "shelter",
+        "bench": "yes",
+        "building": "yes",
+        "ele": "1827",
+        "fireplace": "no",
+        "name": "Pagghiaro Forestale",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9523039,
+              37.7560912
+            ],
+            [
+              14.9522986,
+              37.7561037
+            ],
+            [
+              14.9522881,
+              37.756114
+            ],
+            [
+              14.9522737,
+              37.7561208
+            ],
+            [
+              14.9522573,
+              37.7561233
+            ],
+            [
+              14.9522416,
+              37.7561213
+            ],
+            [
+              14.9522275,
+              37.7561154
+            ],
+            [
+              14.9522167,
+              37.7561061
+            ],
+            [
+              14.9522104,
+              37.7560946
+            ],
+            [
+              14.9522099,
+              37.7560781
+            ],
+            [
+              14.9522185,
+              37.756063
+            ],
+            [
+              14.9522344,
+              37.7560522
+            ],
+            [
+              14.9522545,
+              37.7560479
+            ],
+            [
+              14.9522751,
+              37.7560508
+            ],
+            [
+              14.9522922,
+              37.7560603
+            ],
+            [
+              14.9523024,
+              37.7560747
+            ],
+            [
+              14.9523039,
+              37.7560912
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/365951807",
+      "properties": {
+        "@id": "way/365951807",
+        "access": "yes",
+        "amenity": "shelter",
+        "building": "yes",
+        "ele": "1698",
+        "name": "Rifugio Monte Maletto"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9433125,
+              37.7860913
+            ],
+            [
+              14.9432959,
+              37.7860313
+            ],
+            [
+              14.9433347,
+              37.7860235
+            ],
+            [
+              14.9433267,
+              37.7859971
+            ],
+            [
+              14.9433823,
+              37.7859869
+            ],
+            [
+              14.9434076,
+              37.7860722
+            ],
+            [
+              14.9433125,
+              37.7860913
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/366108713",
+      "properties": {
+        "@id": "way/366108713",
+        "access": "yes",
+        "drinking_water": "no",
+        "ele": "1240",
+        "fee": "no",
+        "name": "Rifugio dagala del picchio",
+        "reservation": "no",
+        "shower": "no",
+        "toilets": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0744147,
+              37.7268478
+            ],
+            [
+              15.0744271,
+              37.7268311
+            ],
+            [
+              15.074455,
+              37.726844
+            ],
+            [
+              15.0744427,
+              37.7268607
+            ],
+            [
+              15.0744147,
+              37.7268478
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/368452643",
+      "properties": {
+        "@id": "way/368452643",
+        "building": "yes",
+        "internet_access": "no",
+        "name": "Rifugio forestale SES",
+        "operator": "Azienda Foreste Demaniali Regione Siciliana",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0513724,
+              37.7722
+            ],
+            [
+              15.0514109,
+              37.7721417
+            ],
+            [
+              15.0514958,
+              37.7721767
+            ],
+            [
+              15.0514573,
+              37.772235
+            ],
+            [
+              15.0513724,
+              37.7722
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/370037537",
+      "properties": {
+        "@id": "way/370037537",
+        "beds": "7",
+        "building": "yes",
+        "capacity": "7",
+        "ele": "1350",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Rifugio di Monte Manfrè",
+        "phone": "+39 349 831 8825",
+        "rooms": "1",
+        "tourism": "alpine_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9799116,
+              37.6714291
+            ],
+            [
+              14.9798467,
+              37.6713249
+            ],
+            [
+              14.980033,
+              37.6712438
+            ],
+            [
+              14.9800791,
+              37.6713182
+            ],
+            [
+              14.9799903,
+              37.671352
+            ],
+            [
+              14.9800159,
+              37.6713872
+            ],
+            [
+              14.9799116,
+              37.6714291
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/372274350",
+      "properties": {
+        "@id": "way/372274350",
+        "access": "yes",
+        "building": "cabin",
+        "ele": "1440",
+        "name": "Rifugio Monte Spagnolo",
+        "shelter_type": "basic_hut",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9619818,
+              37.8234108
+            ],
+            [
+              14.9620703,
+              37.8233112
+            ],
+            [
+              14.9622554,
+              37.8234192
+            ],
+            [
+              14.9621642,
+              37.8235188
+            ],
+            [
+              14.9619818,
+              37.8234108
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/389880518",
+      "properties": {
+        "@id": "way/389880518",
+        "amenity": "shelter",
+        "name": "Rifugio Sciarelle del Cernaro",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9238376,
+              37.8071778
+            ],
+            [
+              14.9238377,
+              37.8071081
+            ],
+            [
+              14.9239557,
+              37.8071082
+            ],
+            [
+              14.9239556,
+              37.8071778
+            ],
+            [
+              14.9238376,
+              37.8071778
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/390086879",
+      "properties": {
+        "@id": "way/390086879",
+        "name": "Rifugio Salto del Cane",
+        "tourism": "alpine_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0374638,
+              37.6786138
+            ],
+            [
+              15.037488,
+              37.6785567
+            ],
+            [
+              15.0376256,
+              37.6785933
+            ],
+            [
+              15.0376014,
+              37.6786503
+            ],
+            [
+              15.0374638,
+              37.6786138
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/390088722",
+      "properties": {
+        "@id": "way/390088722",
+        "access": "yes",
+        "building": "yes",
+        "fee": "no",
+        "fireplace": "yes",
+        "name": "Bivacco Serra Pizzuta Calvarina",
+        "opening_hours": "24/7",
+        "operator": "Ente Forestale",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0253729,
+              37.691567
+            ],
+            [
+              15.025397,
+              37.6915351
+            ],
+            [
+              15.025448,
+              37.6915458
+            ],
+            [
+              15.0254292,
+              37.6915925
+            ],
+            [
+              15.0253729,
+              37.691567
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/437202611",
+      "properties": {
+        "@id": "way/437202611",
+        "amenity": "shelter",
+        "fireplace": "no",
+        "shelter_type": "lean_to"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0875779,
+              37.7287134
+            ],
+            [
+              15.087612,
+              37.7286821
+            ],
+            [
+              15.0876502,
+              37.7287082
+            ],
+            [
+              15.0876162,
+              37.7287395
+            ],
+            [
+              15.0875779,
+              37.7287134
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/453308345",
+      "properties": {
+        "@id": "way/453308345",
+        "access": "yes",
+        "drinking_water": "no",
+        "name": "Bivacco Casa del Vescovo",
+        "shelter_type": "basic_hut",
+        "shelter_type_1": "lean_to",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0249159,
+              37.697283
+            ],
+            [
+              15.0249255,
+              37.6972256
+            ],
+            [
+              15.0250005,
+              37.6972335
+            ],
+            [
+              15.0249908,
+              37.6972909
+            ],
+            [
+              15.0249159,
+              37.697283
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/727473782",
+      "properties": {
+        "@id": "way/727473782",
+        "amenity": "shelter",
+        "loc_name": "U Casottu",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9808176,
+              37.8263361
+            ],
+            [
+              14.9808311,
+              37.8263226
+            ],
+            [
+              14.9808518,
+              37.8263174
+            ],
+            [
+              14.9808727,
+              37.8263221
+            ],
+            [
+              14.9808867,
+              37.8263353
+            ],
+            [
+              14.9808896,
+              37.8263484
+            ],
+            [
+              14.9808849,
+              37.8263611
+            ],
+            [
+              14.9808737,
+              37.8263709
+            ],
+            [
+              14.9808582,
+              37.8263759
+            ],
+            [
+              14.980839,
+              37.8263743
+            ],
+            [
+              14.9808234,
+              37.8263653
+            ],
+            [
+              14.9808155,
+              37.8263513
+            ],
+            [
+              14.9808176,
+              37.8263361
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1004034320",
+      "properties": {
+        "@id": "way/1004034320",
+        "access": "yes",
+        "building": "yes",
+        "capacity": "2",
+        "fee": "no",
+        "fireplace": "yes",
+        "kitchen": "no",
+        "mattress": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.904841,
+              37.7312239
+            ],
+            [
+              14.904829,
+              37.7311391
+            ],
+            [
+              14.904916,
+              37.7311313
+            ],
+            [
+              14.904928,
+              37.7312162
+            ],
+            [
+              14.904841,
+              37.7312239
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1308582729",
+      "properties": {
+        "@id": "way/1308582729",
+        "building": "yes",
+        "building:levels": "1",
+        "capacity:beds": "2 / 4",
+        "description": "Bivacco sempre accessibile.\nLegnaia sempre piena e stufa efficiente.\nPresente un letto a castello abbastanza ampio da poter ospitare due persone molto vicine per ogni piano. Spazio a sufficienza per altre 4 persone a terra e una sul tavolo.",
+        "fee": "no",
+        "fireplace": "yes",
+        "height": "3",
+        "mattress": "no",
+        "name": "Bivacco Zucco Nero",
+        "reservation": "no",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.0523192,
+              37.8387254
+            ],
+            [
+              15.0523247,
+              37.8386848
+            ],
+            [
+              15.052387,
+              37.8386906
+            ],
+            [
+              15.0523799,
+              37.8387306
+            ],
+            [
+              15.0523192,
+              37.8387254
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1314725822",
+      "properties": {
+        "@id": "way/1314725822",
+        "amenity": "shelter",
+        "building": "roof",
+        "layer": "1",
+        "shelter_type": "gazebo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.1215393,
+              37.7054267
+            ],
+            [
+              15.121505,
+              37.705413
+            ],
+            [
+              15.1215028,
+              37.7053826
+            ],
+            [
+              15.1215349,
+              37.7053659
+            ],
+            [
+              15.1215693,
+              37.7053796
+            ],
+            [
+              15.1215714,
+              37.70541
+            ],
+            [
+              15.1215393,
+              37.7054267
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1393453482",
+      "properties": {
+        "@id": "way/1393453482",
+        "access": "yes",
+        "amenity": "shelter",
+        "beds": "4",
+        "description": "accessibile a tutti gratuitamente; all'interno sono presenti 4 posti letto e tavolini; all'esterno sono presenti un pozzo, una legnaia e dei punti fuoco",
+        "fee": "no",
+        "fireplace": "yes",
+        "name": "Bivacco Grandi Querce",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.1001221,
+              37.7910812
+            ],
+            [
+              15.1001721,
+              37.7910351
+            ],
+            [
+              15.1002259,
+              37.7910716
+            ],
+            [
+              15.100176,
+              37.7911176
+            ],
+            [
+              15.1001221,
+              37.7910812
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1482275353",
+      "properties": {
+        "@id": "way/1482275353",
+        "amenity": "shelter",
+        "shelter_type": "lean_to"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9411128,
+              37.6338805
+            ],
+            [
+              14.9410799,
+              37.6338527
+            ],
+            [
+              14.9411208,
+              37.6338224
+            ],
+            [
+              14.9411536,
+              37.6338502
+            ],
+            [
+              14.9411128,
+              37.6338805
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1531452666",
+      "properties": {
+        "@id": "way/1531452666",
+        "amenity": "shelter",
+        "shelter_type": "lean_to"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.100138,
+              37.7910586
+            ],
+            [
+              15.1001045,
+              37.7910384
+            ],
+            [
+              15.1001558,
+              37.7909852
+            ],
+            [
+              15.1001893,
+              37.7910053
+            ],
+            [
+              15.100138,
+              37.7910586
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1542851397",
+      "properties": {
+        "@id": "way/1542851397",
+        "access": "no",
+        "amenity": "shelter",
+        "building": "shed",
+        "building:material": "stone",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9877837,
+              37.8450352
+            ],
+            [
+              14.9877994,
+              37.8450002
+            ],
+            [
+              14.9878513,
+              37.8450146
+            ],
+            [
+              14.9878356,
+              37.8450496
+            ],
+            [
+              14.9878006,
+              37.8450399
+            ],
+            [
+              14.9877837,
+              37.8450352
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1542852620",
+      "properties": {
+        "@id": "way/1542852620",
+        "access": "no",
+        "amenity": "shelter",
+        "building": "shed",
+        "building:material": "stone",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9876555,
+              37.8448097
+            ],
+            [
+              14.9876892,
+              37.8448103
+            ],
+            [
+              14.9876885,
+              37.8448359
+            ],
+            [
+              14.9876637,
+              37.8448355
+            ],
+            [
+              14.9876547,
+              37.8448353
+            ],
+            [
+              14.9876555,
+              37.8448097
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1552567837",
+      "properties": {
+        "@id": "way/1552567837",
+        "amenity": "shelter",
+        "area": "yes",
+        "building": "yes",
+        "ele": "1340",
+        "fireplace": "yes",
+        "int_name": "Pagghiaru di Monte Crisimo",
+        "name": "Pagghiaru di Monte Crisimo",
+        "shelter_type": "basic_hut",
+        "source": "gps"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              15.093776,
+              37.7958759
+            ],
+            [
+              15.0937753,
+              37.79586
+            ],
+            [
+              15.0937892,
+              37.7958513
+            ],
+            [
+              15.0938099,
+              37.7958515
+            ],
+            [
+              15.0938207,
+              37.7958642
+            ],
+            [
+              15.0938205,
+              37.7958763
+            ],
+            [
+              15.093808,
+              37.795888
+            ],
+            [
+              15.0937892,
+              37.7958883
+            ],
+            [
+              15.093776,
+              37.7958759
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/701860424",
+      "properties": {
+        "@id": "node/701860424",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8415837,
+          37.6636814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3089652967",
+      "properties": {
+        "@id": "node/3089652967",
+        "amenity": "shelter",
+        "description": "Si tratta di un antico bivacco di pastori",
+        "name": "Cubburo",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9316904,
+          37.7510115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3868910262",
+      "properties": {
+        "@id": "node/3868910262",
+        "amenity": "shelter",
+        "name": "Bivacco Sastrugi",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0930867,
+          37.7935712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4191444729",
+      "properties": {
+        "@id": "node/4191444729",
+        "amenity": "shelter",
+        "name": "Pagghiaru",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8772272,
+          37.729047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4350127116",
+      "properties": {
+        "@id": "node/4350127116",
+        "amenity": "shelter",
+        "drinking_water": "no",
+        "name": "Pagghiaro",
+        "shelter_type": "weather_shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0753825,
+          37.8231772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4426581882",
+      "properties": {
+        "@id": "node/4426581882",
+        "amenity": "shelter",
+        "loc_name": "Pagghiaru",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.027677,
+          37.8250373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4707994841",
+      "properties": {
+        "@id": "node/4707994841",
+        "amenity": "shelter",
+        "name": "Pagghiaru",
+        "operator": "Azienda Foreste Demaniali R.S.",
+        "shelter_type": "lean_to",
+        "tourism": "picnic_site"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0932098,
+          37.7257109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5770763115",
+      "properties": {
+        "@id": "node/5770763115",
+        "amenity": "shelter",
+        "name": "Cubburo",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.019411,
+          37.6652586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9172271589",
+      "properties": {
+        "@id": "node/9172271589",
+        "amenity": "shelter",
+        "name": "Pagghiaru 'n petra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9590063,
+          37.6804176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9264181880",
+      "properties": {
+        "@id": "node/9264181880",
+        "amenity": "shelter",
+        "description": "Si tratta di un antico bivacco di pastori",
+        "historic": "yes",
+        "name": "Cubburo",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9264,
+          37.7583132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9264539611",
+      "properties": {
+        "@id": "node/9264539611",
+        "amenity": "shelter",
+        "building": "hut",
+        "description": "Si tratta di un antico bivacco di pastori",
+        "name": "Cubburo",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9314687,
+          37.8289867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10121381465",
+      "properties": {
+        "@id": "node/10121381465",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0863979,
+          37.7392517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10610520493",
+      "properties": {
+        "@id": "node/10610520493",
+        "amenity": "shelter",
+        "description": "Antico ricovero pastori",
+        "name": "Cuburro Walter Gulisano",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0144586,
+          37.6512794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12514058398",
+      "properties": {
+        "@id": "node/12514058398",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0981483,
+          37.6589766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12515293641",
+      "properties": {
+        "@id": "node/12515293641",
+        "amenity": "shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0877033,
+          37.6856708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12515569214",
+      "properties": {
+        "@id": "node/12515569214",
+        "amenity": "shelter",
+        "description": "used as a trash, but can be useful, tents why not"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0843554,
+          37.6910533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12515570416",
+      "properties": {
+        "@id": "node/12515570416",
+        "amenity": "shelter",
+        "description": "used as a trash... but can be useful a moment"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0888686,
+          37.6904136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13652950633",
+      "properties": {
+        "@id": "node/13652950633",
+        "alt_name": "Rifugio Ferro di Cavallo",
+        "building": "cabin",
+        "name": "Bivacco Ferro di Cavallo",
+        "shelter_type": "basic_hut",
+        "tourism": "wilderness_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9253055,
+          37.8157004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13710781701",
+      "properties": {
+        "@id": "node/13710781701",
+        "amenity": "shelter",
+        "fixme": "may be invented",
+        "historic": "wayside_shrine",
+        "name": "Altarino Maria Regina della Pace dei tre Palmenti"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0893546,
+          37.8311423
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13747764372",
+      "properties": {
+        "@id": "node/13747764372",
+        "amenity": "shelter",
+        "bench": "yes",
+        "bus": "yes",
+        "check_date": "2026-04-21",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "shelter_type": "public_transport"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1107089,
+          37.665023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13817897687",
+      "properties": {
+        "@id": "node/13817897687",
+        "access": "permissive",
+        "amenity": "shelter",
+        "shelter_type": "basic_hut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9012576,
+          37.7393751
+        ]
+      }
+    }
+  ]
+}

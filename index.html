@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Etna Maps</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <!-- Make sure you put this AFTER Leaflet's CSS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <!-- map data: GeoJSON saved as JavaScript variables (made by tools/prepare_data.py), one variable per file -->
+    <script src="./data/js/trails.js"></script>
+    <script src="./data/js/huts.js"></script>
+    <script src="./data/js/viewpoints.js"></script>
+    <script src="./data/js/craters_and_caves.js"></script>
+    <script src="./data/js/park.js"></script>
+    <script src="./data/js/restricted.js"></script>
+    <script src="./data/js/valledelbove.js"></script>
+
+    <style>
+        body { margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+        #map { position: absolute; top: 0; bottom: 0; width: 100%; }
+
+        /* side panel on the map, like Google Maps */
+        #panel { position: absolute; top: 12px; left: 12px; width: 360px; max-height: calc(100% - 24px);
+                 z-index: 1000; background: white; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+                 display: flex; flex-direction: column; }
+        #top { display: flex; align-items: center; }
+        #search { flex: 1; margin: 12px 6px 12px 12px; padding: 12px 16px; font-size: 16px; border: 1px solid #ccc; border-radius: 24px; outline: none; }
+        #search:focus { border-color: #1a73e8; }
+        #toggle { margin-right: 12px; padding: 8px 10px; font-size: 13px; border: 1px solid #ccc;
+                  border-radius: 16px; background: white; cursor: pointer; white-space: nowrap; }
+        #panel.closed #filters, #panel.closed #content { display: none; }
+        #filters { padding: 0 12px 8px; }
+        .filter { margin: 0 4px 6px 0; padding: 5px 10px; font-size: 13px; border: 1px solid #ccc;
+                  border-radius: 16px; background: white; cursor: pointer; }
+        .filter.off { opacity: 0.4; }
+        .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; }
+        .area { display: inline-block; width: 14px; height: 10px; border: 2px solid; margin-right: 4px; vertical-align: middle; }
+        .line { display: inline-block; width: 18px; border-top: 4px solid; margin-right: 4px; vertical-align: middle; }
+        #content { overflow-y: auto; padding: 0 12px 12px; border-top: 1px solid #eee; }
+        #count { color: #666; font-size: 13px; margin: 8px 0; }
+        .result { padding: 8px 4px; border-bottom: 1px solid #eee; cursor: pointer; }
+        .result:hover { background: #f1f3f4; }
+        .result small { color: #666; }
+        h2 { margin: 6px 0 2px; font-size: 22px; }
+        .type { color: #666; margin-bottom: 8px; }
+        table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; }
+        td { padding: 5px 0; border-bottom: 1px solid #eee; }
+        td:first-child { color: #666; width: 40%; }
+        .button { display: inline-block; margin: 6px 4px 0 0; padding: 8px 14px; border-radius: 18px; font-size: 14px;
+                  border: 1px solid #1a73e8; color: #1a73e8; background: white; text-decoration: none; cursor: pointer; }
+
+        /* legend */
+        .legend { background: white; padding: 8px 10px; border-radius: 8px; box-shadow: 0 1px 5px rgba(0,0,0,0.4);
+                  font-size: 13px; line-height: 20px; }
+
+        /* phone: panel at the bottom */
+        @media (max-width: 700px) {
+            #panel { top: auto; bottom: 0; left: 0; width: 100%; max-height: 45%; border-radius: 12px 12px 0 0; }
+        }
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+
+    <div id="panel">
+        <div id="top">
+            <input id="search" type="search" placeholder="Search Etna: trails, huts, craters...">
+            <button id="toggle">Hide list</button>
+        </div>
+        <div id="filters"></div>
+        <div id="content"></div>
+    </div>
+
+    <script>
+        // ---------- 1. MAP ----------
+        //latitude longitude
+        const map = L.map('map', { zoomControl: false }).setView([37.745, 15.0], 11);
+        L.control.zoom({ position: 'topright' }).addTo(map);
+        L.control.scale({ imperial: false, position: 'bottomright' }).addTo(map);
+
+        // ---------- 2. BASE MAPS (tile services) ----------
+        const EsriStreets = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+            maxZoom: 19,
+            attribution: 'Tiles &copy; Esri'
+        }).addTo(map);
+        const OpenTopoMap = L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+            maxZoom: 17,
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, SRTM | &copy; OpenTopoMap'
+        });
+        const EsriSatellite = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+            maxZoom: 19,
+            attribution: 'Imagery &copy; Esri'
+        });
+
+        // ---------- 3. SYMBOLS ----------
+        // one colour for each category of points
+        const categories = {
+            hut:       { name: 'Huts',            color: '#a0522d' },
+            viewpoint: { name: 'Peaks & viewpoints', color: '#7048e8' },
+            nature:    { name: 'Craters & caves', color: '#e8590c' }
+        };
+        // trail difficulty (CAI scale): colour and line pattern
+        const difficulties = {
+            easy:      { name: 'Easy (T)',      color: '#2f9e44', dash: null },
+            moderate:  { name: 'Moderate (E)',  color: '#1971c2', dash: '10 6' },
+            difficult: { name: 'Difficult (EE)', color: '#c92a2a', dash: '2 6' },
+            unknown:   { name: 'Not classified', color: '#868e96', dash: '1 5' }
+        };
+
+        function geojsonMarkerOptions(color) {
+            return {
+                radius: 8,
+                fillColor: color,
+                color: "#fff",
+                weight: 2,
+                opacity: 1,
+                fillOpacity: 0.9
+            };
+        }
+
+        function trailStyle(feature) {
+            let d = difficulties[feature.properties.difficulty];
+            return { color: d.color, weight: 4, dashArray: d.dash, opacity: 0.9 };
+        }
+
+        // ---------- 4. GEOJSON LAYERS ----------
+        // areas (polygons) first, so they stay under the trails and the points
+        const areas = {
+            restricted:   { name: 'Summit area (guides only)', color: '#e03131', fill: 0.2,  dash: '4 4' },
+            valledelbove: { name: 'Valle del Bove',            color: '#8d6e63', fill: 0.25, dash: null }
+        };
+        function areaLayer(data, key) {
+            let a = areas[key];
+            return L.geoJSON(data, {
+                style: { color: a.color, weight: 2, dashArray: a.dash, fillColor: a.color, fillOpacity: a.fill },
+                onEachFeature: function (feature, layer) {
+                    // name when the mouse is over the area (the click still gives the coordinates)
+                    layer.bindTooltip(feature.properties.name, { sticky: true });
+                }
+            }).addTo(map);
+        }
+        const valleGJ = areaLayer(valledelbove, 'valledelbove');
+        const restrictedGJ = areaLayer(restricted, 'restricted');
+
+        let allFeatures = [];     // every point and trail, used by the search and the list
+        let selected = null;      // the element shown in the panel
+
+        // length of a trail in km, measured by Leaflet (distanceTo = distance in metres between two points)
+        function trailLength(layer) {
+            let lines = layer.getLatLngs();          // LineString: [points]   MultiLineString: [[points], [points]]
+            if (!Array.isArray(lines[0])) lines = [lines];
+            let m = 0;
+            lines.forEach(function (line) {
+                for (let i = 1; i < line.length; i++) m += line[i - 1].distanceTo(line[i]);
+            });
+            return (m / 1000).toFixed(1);
+        }
+
+        function onEachFeature(feature, layer) {
+            if (feature.properties.category === 'trail') feature.properties.length_km = trailLength(layer);
+            if (feature.properties && feature.properties.name) {
+                layer.bindTooltip(feature.properties.name);
+                layer.on('click', function (e) {
+                    L.DomEvent.stopPropagation(e);      // do not open the coordinates popup
+                    showDetails(feature, layer);
+                });
+                allFeatures.push({ feature: feature, layer: layer });
+            }
+        }
+
+        // a layer for every category of points
+        function pointsLayer(data, category) {
+            return L.geoJSON(data, {
+                pointToLayer: function (feature, latlng) {
+                    return L.circleMarker(latlng, geojsonMarkerOptions(categories[category].color));
+                },
+                onEachFeature: onEachFeature
+            }).addTo(map);
+        }
+        const hutsGJ = pointsLayer(huts, 'hut');
+        const viewpointsGJ = pointsLayer(viewpoints, 'viewpoint');
+        const natureGJ = pointsLayer(craters_and_caves, 'nature');
+
+        // a layer for every trail difficulty (filter on the "difficulty" property)
+        function trailsLayer(difficulty) {
+            return L.geoJSON(trails, {
+                filter: function (feature) { return feature.properties.difficulty === difficulty; },
+                style: trailStyle,
+                onEachFeature: onEachFeature
+            }).addTo(map);
+        }
+        const easyGJ = trailsLayer('easy');
+        const moderateGJ = trailsLayer('moderate');
+        const difficultGJ = trailsLayer('difficult');
+        const unknownGJ = trailsLayer('unknown');       // trails without cai_scale in OSM
+
+        // park boundary (polygon)
+        const parkGJ = L.geoJSON(park, {
+            style: { color: '#2b8a3e', weight: 2, dashArray: '6 5', fillOpacity: 0.05 },
+            interactive: false
+        }).addTo(map);
+
+        // ---------- 5. LAYER CONTROL ----------
+        const baseMaps = {
+            "Streets (Esri)": EsriStreets,
+            "Topographic (OpenTopoMap)": OpenTopoMap,
+            "Satellite (Esri)": EsriSatellite
+        };
+        const overlayMaps = {
+            "Etna Park boundary": parkGJ,
+            "Summit area (guides only)": restrictedGJ,
+            "Valle del Bove": valleGJ
+        };
+        const layerControl = L.control.layers(baseMaps, overlayMaps, { position: 'topright' }).addTo(map);
+        // an area switched on again goes under the trails and points
+        map.on('overlayadd', function (e) { e.layer.bringToBack(); });
+
+        // ---------- 6. LEGEND ----------
+        const legend = L.control({ position: 'bottomright' });
+        legend.onAdd = function () {
+            let div = L.DomUtil.create('div', 'legend');
+            let html = '<b>Legend</b><br>';
+            for (let key in difficulties) {
+                let d = difficulties[key];
+                html += '<span class="line" style="border-color:' + d.color + (d.dash ? ';border-top-style:dashed' : '') + '"></span>' + d.name + '<br>';
+            }
+            for (let key in areas) {
+                html += '<span class="area" style="border-color:' + areas[key].color + ';background:' + areas[key].color + '55"></span>' + areas[key].name + '<br>';
+            }
+            for (let key in categories) {
+                html += '<span class="dot" style="background:' + categories[key].color + '"></span>' + categories[key].name + '<br>';
+            }
+            div.innerHTML = html;
+            return div;
+        };
+        legend.addTo(map);
+
+        // ---------- 7. FILTERS (switch layers on and off) ----------
+        const filterLayers = [
+            { name: 'Huts', layer: hutsGJ, color: categories.hut.color },
+            { name: 'Peaks & viewpoints', layer: viewpointsGJ, color: categories.viewpoint.color },
+            { name: 'Craters & caves', layer: natureGJ, color: categories.nature.color },
+            { name: 'Easy', layer: easyGJ, color: difficulties.easy.color, line: true },
+            { name: 'Moderate', layer: moderateGJ, color: difficulties.moderate.color, line: true },
+            { name: 'Difficult', layer: difficultGJ, color: difficulties.difficult.color, line: true },
+            { name: 'Not classified', layer: unknownGJ, color: difficulties.unknown.color, line: true }
+        ];
+        filterLayers.forEach(function (f) {
+            let button = document.createElement('button');
+            button.className = 'filter';
+            button.innerHTML = (f.line ? '<span class="line" style="border-color:' + f.color + '"></span>'
+                                       : '<span class="dot" style="background:' + f.color + '"></span>') + f.name;
+            button.onclick = function () {
+                if (map.hasLayer(f.layer)) {
+                    map.removeLayer(f.layer);
+                    button.classList.add('off');
+                } else {
+                    map.addLayer(f.layer);
+                    button.classList.remove('off');
+                }
+                showList();
+            };
+            document.getElementById('filters').appendChild(button);
+        });
+
+        // ---------- 8. SEARCH AND LIST ----------
+        allFeatures.sort(function (a, b) { return a.feature.properties.name.localeCompare(b.feature.properties.name); });
+
+        function isOnMap(item) {
+            // the element is visible if its group (hutsGJ, easyGJ ...) is on the map
+            return filterLayers.some(function (f) { return map.hasLayer(f.layer) && f.layer.hasLayer(item.layer); });
+        }
+
+        // the names come from OpenStreetMap and are in Italian: these English words are added to the
+        // search text, so a foreign visitor can also search "hut", "crater", "cave", "mount"...
+        const englishWords = {
+            rifugio: 'hut refuge', bivacco: 'bivouac hut', casermetta: 'hut', capanna: 'hut cabin',
+            grotta: 'cave', grotte: 'caves', abisso: 'cave pit', cratere: 'crater', crateri: 'craters',
+            bocche: 'vents craters', monte: 'mount mountain', monti: 'mounts mountains', pizzo: 'peak', pizzi: 'peaks',
+            sentiero: 'trail path', pista: 'track trail', valle: 'valley', lago: 'lake', bosco: 'wood forest',
+            piano: 'plain', rocca: 'rock', serra: 'ridge', neviera: 'snow pit', osservatorio: 'observatory',
+            monastero: 'monastery', castagno: 'chestnut tree', ilice: 'holm oak tree'
+        };
+
+        // everything the search looks at: name, English name, type, and the English words above
+        function searchText(p) {
+            let text = (p.name + ' ' + (p.name_en || '') + ' ' + (p.subtype || '') + ' '
+                        + (p.category === 'trail' ? 'trail path ' + difficulties[p.difficulty].name : '')).toLowerCase();
+            for (let word in englishWords) {
+                if (text.indexOf(word) !== -1) text += ' ' + englishWords[word];
+            }
+            return text;
+        }
+
+        function showList() {
+            let text = document.getElementById('search').value.toLowerCase();
+            let html = '';
+            let n = 0;
+            allFeatures.forEach(function (item, i) {
+                let p = item.feature.properties;
+                if (isOnMap(item) && searchText(p).indexOf(text) !== -1) {
+                    let info = p.category === 'trail'
+                        ? difficulties[p.difficulty].name + ' · ' + p.length_km + ' km'
+                        : p.subtype + (p.ele ? ' · ' + p.ele + ' m' : '');
+                    html += '<div class="result" data-i="' + i + '"><b>' + p.name + '</b><br><small>' + info + '</small></div>';
+                    n++;
+                }
+            });
+            document.getElementById('content').innerHTML = '<div id="count">' + n + ' results</div>' + html;
+            document.querySelectorAll('.result').forEach(function (div) {
+                div.onclick = function () {
+                    let item = allFeatures[div.dataset.i];
+                    showDetails(item.feature, item.layer);
+                };
+            });
+        }
+        document.getElementById('search').oninput = function () {
+            document.getElementById('panel').classList.remove('closed');   // typing opens the list again
+            document.getElementById('toggle').innerHTML = 'Hide list';
+            showList();
+        };
+
+        // button to hide / show the list (the map stays bigger)
+        document.getElementById('toggle').onclick = function () {
+            let panel = document.getElementById('panel');
+            panel.classList.toggle('closed');
+            this.innerHTML = panel.classList.contains('closed') ? 'Show list' : 'Hide list';
+        };
+
+        // ---------- 9. DETAILS PANEL ----------
+        function row(label, value) {
+            return value ? '<tr><td>' + label + '</td><td>' + value + '</td></tr>' : '';
+        }
+
+        // normal style of an element (the same used when the layers are created)
+        function normalStyle(item) {
+            let p = item.feature.properties;
+            if (p.category === 'trail') return trailStyle(item.feature);
+            return geojsonMarkerOptions(categories[p.category].color);
+        }
+
+        let halo = null;          // dark line drawn under the selected trail
+
+        function unselect() {
+            if (selected === null) return;
+            allFeatures.forEach(function (item) { item.layer.setStyle(normalStyle(item)); });   // everything back to normal
+            if (halo !== null) { map.removeLayer(halo); halo = null; }
+            selected = null;
+        }
+
+        // fade all the other elements, so the selected one stands out
+        function fadeAll() {
+            allFeatures.forEach(function (item) {
+                if (item.feature.properties.category === 'trail') item.layer.setStyle({ opacity: 0.25 });
+                else item.layer.setStyle({ opacity: 0.3, fillOpacity: 0.3 });
+            });
+        }
+
+        function showDetails(feature, layer) {
+            unselect();
+            selected = { feature: feature, layer: layer };
+            let p = feature.properties;
+            let point;   // coordinates shown in the table
+
+            if (p.category === 'trail') {
+                fadeAll();
+                halo = L.geoJSON(feature, { style: { color: '#000', weight: 12, opacity: 0.7 }, interactive: false }).addTo(map);
+                layer.setStyle({ color: '#ffd43b', weight: 7, opacity: 1, dashArray: null });   // yellow on a dark halo
+                layer.bringToFront();
+                map.fitBounds(layer.getBounds(), { padding: [50, 50] });
+                let g = feature.geometry;                 // first point of the trail (attention: [lon, lat])
+                let c = g.type === 'LineString' ? g.coordinates[0] : g.coordinates[0][0];
+                point = [c[1], c[0]];
+            } else {
+                fadeAll();
+                layer.setStyle({ radius: 12, fillColor: '#ffd43b', fillOpacity: 1, color: '#000', weight: 3, opacity: 1 });
+                layer.bringToFront();
+                map.setView(layer.getLatLng(), 14);
+                point = [layer.getLatLng().lat, layer.getLatLng().lng];
+            }
+
+            let html = '<button class="button" id="back">&larr; Back to list</button>';
+            html += '<h2>' + p.name + '</h2>';
+            if (p.category === 'trail') {
+                html += '<div class="type">Trail ' + (p.ref || '') + ' · ' + difficulties[p.difficulty].name + '</div>';
+            } else {
+                html += '<div class="type">' + p.subtype + '</div>';
+            }
+            html += '<table>';
+            html += row('From', p.from);
+            html += row('To', p.to);
+            html += row('Length', p.length_km ? p.length_km + ' km' : '');
+            html += row('English name', p.name_en);
+            html += row('Altitude', p.ele ? p.ele + ' m' : '');
+            html += row(p.category === 'trail' ? 'Start' : 'Coordinates', point[0].toFixed(5) + ', ' + point[1].toFixed(5));
+            html += '</table>';
+            html += '<a class="button" target="_blank" href="' + p.osm + '">OpenStreetMap</a>';   // the same element on OSM
+
+            document.getElementById('content').innerHTML = html;
+            document.getElementById('back').onclick = function () { unselect(); showList(); };
+        }
+
+        // ---------- 10. CLICK ON THE MAP: COORDINATES (as in test.html) ----------
+        var popup = L.popup();
+
+        function onMapClick(e) {
+            let lat = e.latlng.lat;
+            let lng = e.latlng.lng;
+            popup
+                .setLatLng(e.latlng)
+                .setContent("latitude: " + lat.toFixed(5) + "<br>longitude: " + lng.toFixed(5))
+                .openOn(map);
+        }
+        map.on('click', onMapClick);
+
+        // ---------- 11. START ----------
+        showList();
+    </script>
+</body>
+</html>

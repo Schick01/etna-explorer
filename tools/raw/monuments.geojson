@@ -1,0 +1,54 @@
+{
+ "type": "FeatureCollection",
+ "generator": "overpass-turbo",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "node/681536913",
+   "properties": {
+    "@id": "node/681536913",
+    "name": "Ilice di Carrinu",
+    "natural": "tree",
+    "ele": "950"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.095,
+     37.71821
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/64366761",
+   "properties": {
+    "@id": "way/64366761",
+    "name": "Monastero di San Nicolò l'Arena"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.02243,
+     37.63094
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/478457471",
+   "properties": {
+    "@id": "way/478457471",
+    "name": "Osservatorio Astrofisico di Catania",
+    "man_made": "observatory"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.97452,
+     37.69277
+    ]
+   }
+  }
+ ]
+}

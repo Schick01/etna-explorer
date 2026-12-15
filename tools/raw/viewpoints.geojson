@@ -1,0 +1,3985 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-14T12:31:50Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/220017349",
+      "properties": {
+        "@id": "way/220017349",
+        "building": "yes",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.9003895,
+              37.8556578
+            ],
+            [
+              14.9003793,
+              37.8556273
+            ],
+            [
+              14.9004327,
+              37.8556161
+            ],
+            [
+              14.900443,
+              37.8556466
+            ],
+            [
+              14.9003895,
+              37.8556578
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/220017351",
+      "properties": {
+        "@id": "way/220017351",
+        "building": "yes",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              14.901823,
+              37.8561682
+            ],
+            [
+              14.9018042,
+              37.8561396
+            ],
+            [
+              14.9018404,
+              37.8561247
+            ],
+            [
+              14.9018592,
+              37.8561534
+            ],
+            [
+              14.901823,
+              37.8561682
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/285931514",
+      "properties": {
+        "@id": "node/285931514",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0801675,
+          37.6139358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/383473994",
+      "properties": {
+        "@id": "node/383473994",
+        "ele": "949",
+        "name": "Monti Rossi",
+        "natural": "peak",
+        "wikidata": "Q3862456",
+        "wikipedia": "it:Monti Rossi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0110264,
+          37.6192718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/418173987",
+      "properties": {
+        "@id": "node/418173987",
+        "ele": "1746.0",
+        "name": "Monte Concazza",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0585078,
+          37.7655526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/439256045",
+      "properties": {
+        "@id": "node/439256045",
+        "ele": "1274",
+        "name": "Monte Turchio",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8927044,
+          37.7137036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/441414774",
+      "properties": {
+        "@id": "node/441414774",
+        "ele": "1411.5",
+        "name": "Monte Ruvolo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8940101,
+          37.7482429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/441414775",
+      "properties": {
+        "@id": "node/441414775",
+        "ele": "1627.6",
+        "name": "Monte Lepre",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9188223,
+          37.7552221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/441414777",
+      "properties": {
+        "@id": "node/441414777",
+        "ele": "1513.1",
+        "name": "Monte Arso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9125073,
+          37.7561085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/441414778",
+      "properties": {
+        "@id": "node/441414778",
+        "ele": "1612.9",
+        "name": "Monte Egitto",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9284396,
+          37.7664106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/441414877",
+      "properties": {
+        "@id": "node/441414877",
+        "ele": "1005",
+        "name": "Monte Paparia",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8530266,
+          37.7574702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/443142091",
+      "properties": {
+        "@id": "node/443142091",
+        "ele": "2151",
+        "name": "Monte Frumento delle Concazze",
+        "natural": "peak",
+        "wikidata": "Q31639282"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0406448,
+          37.7699655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/443146622",
+      "properties": {
+        "@id": "node/443146622",
+        "ele": "1878",
+        "name": "Monte Rosso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9363636,
+          37.7448671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/443146623",
+      "properties": {
+        "@id": "node/443146623",
+        "ele": "1560",
+        "name": "Monte Intraleo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9147888,
+          37.7221615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/460439964",
+      "properties": {
+        "@id": "node/460439964",
+        "name": "Monte Barca",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.820788,
+          37.7718276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/460439969",
+      "properties": {
+        "@id": "node/460439969",
+        "ele": "602",
+        "name": "Poggio Mottese",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8766294,
+          37.6479469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/460439971",
+      "properties": {
+        "@id": "node/460439971",
+        "contamination": "asbestos",
+        "ele": "533",
+        "hazard": "contamination",
+        "name": "Monte Calvario",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8754793,
+          37.6411711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/460439975",
+      "properties": {
+        "@id": "node/460439975",
+        "ele": "1821.4",
+        "name": "Monte Vetore",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9835206,
+          37.6910352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/460439978",
+      "properties": {
+        "@id": "node/460439978",
+        "ele": "1963",
+        "name": "Monte Nero degli Zappini",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9783989,
+          37.7035912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/471947370",
+      "properties": {
+        "@id": "node/471947370",
+        "ele": "1603",
+        "name": "Monte Testa",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9227919,
+          37.727988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/472754977",
+      "properties": {
+        "@id": "node/472754977",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1176313,
+          37.7183552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/488310180",
+      "properties": {
+        "@id": "node/488310180",
+        "ele": "1822.4",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0456126,
+          37.7759797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/488310198",
+      "properties": {
+        "@id": "node/488310198",
+        "ele": "1901.8",
+        "name": "Monte Zappinazzo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0433828,
+          37.7756722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/488310525",
+      "properties": {
+        "@id": "node/488310525",
+        "ele": "1799",
+        "name": "Monti Conconi",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0472236,
+          37.7772447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/517445226",
+      "properties": {
+        "@id": "node/517445226",
+        "name": "Monte Fontane",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0841879,
+          37.738533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/564739938",
+      "properties": {
+        "@id": "node/564739938",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0091887,
+          37.7811128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/565437445",
+      "properties": {
+        "@id": "node/565437445",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0601336,
+          37.7140906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/625842231",
+      "properties": {
+        "@id": "node/625842231",
+        "ele": "1272.7",
+        "name": "Monte Peloso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8828666,
+          37.7327575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/625842593",
+      "properties": {
+        "@id": "node/625842593",
+        "ele": "1567",
+        "name": "Monte Gallo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.918405,
+          37.7261996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/625842639",
+      "properties": {
+        "@id": "node/625842639",
+        "ele": "1694",
+        "name": "Monte Albano",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9341622,
+          37.7256582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/663170995",
+      "properties": {
+        "@id": "node/663170995",
+        "ele": "1670",
+        "name": "Monte Nuovo (eruzione 1763)",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9226546,
+          37.7480195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/663258574",
+      "properties": {
+        "@id": "node/663258574",
+        "ele": "1878",
+        "name": "Monte Vituddi",
+        "natural": "peak",
+        "source": "SITR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9494326,
+          37.7294204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/663258599",
+      "properties": {
+        "@id": "node/663258599",
+        "ele": "1880",
+        "name": "Monte Capre",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9413096,
+          37.7434104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/663258644",
+      "properties": {
+        "@id": "node/663258644",
+        "ele": "2028.4",
+        "name": "Monte Palestra",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9561754,
+          37.7411633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/663258687",
+      "properties": {
+        "@id": "node/663258687",
+        "ele": "1928.7",
+        "name": "Poggio La Caccia",
+        "natural": "peak",
+        "source": "SITR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9520609,
+          37.7487833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/663258733",
+      "properties": {
+        "@id": "node/663258733",
+        "ele": "1800.8",
+        "name": "Monte Nunziata",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9480693,
+          37.7636126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/663258802",
+      "properties": {
+        "@id": "node/663258802",
+        "ele": "1826.2",
+        "natural": "peak",
+        "source": "SITR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9563915,
+          37.7693712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/663258818",
+      "properties": {
+        "@id": "node/663258818",
+        "ele": "1801.0",
+        "name": "Monte Scavo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9515505,
+          37.7735177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/663259014",
+      "properties": {
+        "@id": "node/663259014",
+        "ele": "1773",
+        "name": "Monte Maletto",
+        "natural": "peak",
+        "source": "SITR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9424061,
+          37.7936712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/663259087",
+      "properties": {
+        "@id": "node/663259087",
+        "ele": "1541.4",
+        "name": "Monte Spagnolo",
+        "natural": "peak",
+        "source": "carta geologica"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9521799,
+          37.8257861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/663314309",
+      "properties": {
+        "@id": "node/663314309",
+        "ele": "1325",
+        "name": "Monte Calanna",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0727554,
+          37.7200877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/663332896",
+      "properties": {
+        "@id": "node/663332896",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0915975,
+          37.7427217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/679557623",
+      "properties": {
+        "@id": "node/679557623",
+        "ele": "1385.0",
+        "name": "Monte Tre Frati",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8996565,
+          37.7385563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/679605296",
+      "properties": {
+        "@id": "node/679605296",
+        "ele": "1756",
+        "name": "Monte Rosso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0486855,
+          37.8111782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683052484",
+      "properties": {
+        "@id": "node/683052484",
+        "ele": "1492",
+        "name": "Monte Salto del Cane",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0367567,
+          37.680629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683055876",
+      "properties": {
+        "@id": "node/683055876",
+        "ele": "1284",
+        "name": "Monte Arcimis",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0632205,
+          37.6900986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683064541",
+      "properties": {
+        "@id": "node/683064541",
+        "ele": "991",
+        "name": "Monte Gervasi",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0294158,
+          37.6429224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683066288",
+      "properties": {
+        "@id": "node/683066288",
+        "ele": "954",
+        "name": "Monte Nocilla",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0061308,
+          37.6353184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683066327",
+      "properties": {
+        "@id": "node/683066327",
+        "ele": "945",
+        "name": "Monte San Nicola",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0214096,
+          37.6354823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683066356",
+      "properties": {
+        "@id": "node/683066356",
+        "ele": "1042",
+        "name": "Monte Serra Pizzuta",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0180908,
+          37.6408436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683066777",
+      "properties": {
+        "@id": "node/683066777",
+        "ele": "1035.7",
+        "name": "Monte Arso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0375466,
+          37.6447945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683072140",
+      "properties": {
+        "@id": "node/683072140",
+        "ele": "1131.3",
+        "name": "Monte Rinazzi",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9913263,
+          37.6587018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683072141",
+      "properties": {
+        "@id": "node/683072141",
+        "ele": "1178.2",
+        "name": "Monte Rinazzelli",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9930642,
+          37.6621035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683072260",
+      "properties": {
+        "@id": "node/683072260",
+        "ele": "1381.5",
+        "name": "Monte Grosso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0066619,
+          37.6720758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683072305",
+      "properties": {
+        "@id": "node/683072305",
+        "ele": "1392",
+        "name": "Monte Ardicazzi",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9953447,
+          37.6723494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683072427",
+      "properties": {
+        "@id": "node/683072427",
+        "ele": "1534.7",
+        "name": "Monte Capriolo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9932678,
+          37.6804831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683072558",
+      "properties": {
+        "@id": "node/683072558",
+        "alt_name": "Monte Gemmellaro",
+        "ele": "1511.5",
+        "name": "Monte Gemmellaro",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0094448,
+          37.6793355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683952333",
+      "properties": {
+        "@id": "node/683952333",
+        "ele": "1398",
+        "name": "Monte Sona",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9841716,
+          37.6704316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/683952452",
+      "properties": {
+        "@id": "node/683952452",
+        "ele": "1460",
+        "name": "Monte Manfrè",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9804875,
+          37.6738314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/685117563",
+      "properties": {
+        "@id": "node/685117563",
+        "ele": "1633.4",
+        "name": "Rocca Musarra",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0560716,
+          37.7403455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/685117566",
+      "properties": {
+        "@id": "node/685117566",
+        "ele": "1416.1",
+        "name": "Rocca Capra",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.067989,
+          37.7415555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/685117569",
+      "properties": {
+        "@id": "node/685117569",
+        "ele": "1533.0",
+        "name": "Monte Cerasa",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0705325,
+          37.7455509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/685117570",
+      "properties": {
+        "@id": "node/685117570",
+        "ele": "1608.9",
+        "name": "Monte Scorsone",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0675952,
+          37.7474079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/685117571",
+      "properties": {
+        "@id": "node/685117571",
+        "ele": "1627.0",
+        "name": "Monte Rinatu",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0670247,
+          37.7508944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/685149284",
+      "properties": {
+        "@id": "node/685149284",
+        "name": "Monte Po",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0499745,
+          37.6737709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/686326536",
+      "properties": {
+        "@id": "node/686326536",
+        "name": "Monte La Nave",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9199581,
+          37.8205191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/718560919",
+      "properties": {
+        "@id": "node/718560919",
+        "ele": "1725",
+        "name": "Monti Nespole 3",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9270963,
+          37.7346189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/718596990",
+      "properties": {
+        "@id": "node/718596990",
+        "ele": "1749",
+        "name": "Monte Leporello",
+        "natural": "peak",
+        "wikidata": "Q3861677",
+        "wikipedia": "it:Monte Leporello"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9313951,
+          37.7368708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/718596993",
+      "properties": {
+        "@id": "node/718596993",
+        "ele": "1734",
+        "name": "Monte De Fiore 1 (1974)",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9269681,
+          37.7434275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/718596995",
+      "properties": {
+        "@id": "node/718596995",
+        "ele": "1938",
+        "name": "Monte Fornello",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9488306,
+          37.7415915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/913645969",
+      "properties": {
+        "@id": "node/913645969",
+        "ele": "854.0",
+        "name": "Monte Gorna",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0776557,
+          37.6494203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/913731249",
+      "properties": {
+        "@id": "node/913731249",
+        "ele": "559",
+        "name": "Monte Serra",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0922305,
+          37.6182115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/913731264",
+      "properties": {
+        "@id": "node/913731264",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0921788,
+          37.6183202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/914476917",
+      "properties": {
+        "@id": "node/914476917",
+        "ele": "2414",
+        "name": "Monte Pizzillo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0103221,
+          37.7928173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/914477135",
+      "properties": {
+        "@id": "node/914477135",
+        "ele": "2043.2",
+        "name": "Monte Nero",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0298737,
+          37.8074146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/922473933",
+      "properties": {
+        "@id": "node/922473933",
+        "ele": "944",
+        "name": "Monpeloso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0345965,
+          37.6331417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/922473939",
+      "properties": {
+        "@id": "node/922473939",
+        "description": "Vasto cratere di origine preistorica, collassato e ormai irriconoscibile nelle sue forme, appare totalmente ricoperto da una fitta boscaglia di castagni.",
+        "ele": "1098",
+        "name": "Monte Cicirello",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0664119,
+          37.6704243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/922473941",
+      "properties": {
+        "@id": "node/922473941",
+        "ele": "903.8",
+        "name": "Monte Fusaro",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0089007,
+          37.6272888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/922473957",
+      "properties": {
+        "@id": "node/922473957",
+        "ele": "910.9",
+        "name": "Monte Ilice",
+        "natural": "peak",
+        "wikidata": "Q3861632",
+        "wikipedia": "it:Monte Ilice"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0817148,
+          37.6646708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/937848733",
+      "properties": {
+        "@id": "node/937848733",
+        "ele": "933",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0145869,
+          37.619864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1129367952",
+      "properties": {
+        "@id": "node/1129367952",
+        "ele": "1616.8",
+        "name": "Monte Santa Maria",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9944632,
+          37.8256552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1147059638",
+      "properties": {
+        "@id": "node/1147059638",
+        "ele": "1630.2",
+        "name": "Primo Monte",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0653798,
+          37.7901762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1147059719",
+      "properties": {
+        "@id": "node/1147059719",
+        "ele": "1655.5",
+        "name": "Secondo Monte",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0605588,
+          37.7858861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1284865072",
+      "properties": {
+        "@id": "node/1284865072",
+        "ele": "1279.1",
+        "name": "Monte Fontane",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0842735,
+          37.73871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1284865499",
+      "properties": {
+        "@id": "node/1284865499",
+        "ele": "1303.9",
+        "name": "Monte Minardo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8706414,
+          37.7358791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1284871540",
+      "properties": {
+        "@id": "node/1284871540",
+        "ele": "2845",
+        "name": "Pizzi Dèneri",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0171873,
+          37.7649062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1284885789",
+      "properties": {
+        "@id": "node/1284885789",
+        "ele": "800.8",
+        "name": "Monte Culma",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1511797,
+          37.8613557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1284889882",
+      "properties": {
+        "@id": "node/1284889882",
+        "ele": "1100",
+        "name": "Monte Arso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9405861,
+          37.6615652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1284913669",
+      "properties": {
+        "@id": "node/1284913669",
+        "ele": "965",
+        "name": "Monte Colarandazzo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0940171,
+          37.8285163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1297249766",
+      "properties": {
+        "@id": "node/1297249766",
+        "ele": "1887.7",
+        "name": "Monte Corvo",
+        "natural": "peak",
+        "source": "GPS,WMS Sizilien"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0392319,
+          37.7797963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1313152453",
+      "properties": {
+        "@id": "node/1313152453",
+        "ele": "1914.6",
+        "name": "Monte Scavo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9655607,
+          37.7126237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1313152467",
+      "properties": {
+        "@id": "node/1313152467",
+        "ele": "1815",
+        "name": "Monte Denza",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9644885,
+          37.7054477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1313152509",
+      "properties": {
+        "@id": "node/1313152509",
+        "ele": "1780",
+        "name": "Monte Fontanelle",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.951358,
+          37.7158426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1313152523",
+      "properties": {
+        "@id": "node/1313152523",
+        "ele": "1751",
+        "name": "Monte Palomba",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.954901,
+          37.7132085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1490665162",
+      "properties": {
+        "@id": "node/1490665162",
+        "ele": "1843",
+        "name": "Monte Conca",
+        "natural": "peak",
+        "source": "GPS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0369655,
+          37.7911046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1516953878",
+      "properties": {
+        "@id": "node/1516953878",
+        "ele": "1300.1",
+        "name": "Monte Sellato",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8896386,
+          37.729977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1554886091",
+      "properties": {
+        "@id": "node/1554886091",
+        "ele": "1924.3",
+        "name": "Monte Tanaurpi",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0314261,
+          37.793207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1600233336",
+      "properties": {
+        "@id": "node/1600233336",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0951649,
+          37.6188993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1645729104",
+      "properties": {
+        "@id": "node/1645729104",
+        "ele": "1614.4",
+        "name": "Monte Collabasso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0064024,
+          37.8286186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1645729105",
+      "properties": {
+        "@id": "node/1645729105",
+        "ele": "1680.2",
+        "name": "Monte Pomiciaro",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9572206,
+          37.8108646
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2020172869",
+      "properties": {
+        "@id": "node/2020172869",
+        "ele": "1739",
+        "name": "Monte Zoccolaro",
+        "natural": "peak",
+        "tourism": "viewpoint",
+        "wikidata": "Q3862136",
+        "wikipedia": "it:Monte Zoccolaro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0563912,
+          37.7144604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2030911216",
+      "properties": {
+        "@id": "node/2030911216",
+        "ele": "2144",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9690583,
+          37.7280794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2030911223",
+      "properties": {
+        "@id": "node/2030911223",
+        "ele": "2158",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9704119,
+          37.7283826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2030911232",
+      "properties": {
+        "@id": "node/2030911232",
+        "ele": "2238",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9726693,
+          37.7290333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2030911240",
+      "properties": {
+        "@id": "node/2030911240",
+        "ele": "2260",
+        "name": "Monte Pecoraro",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9681999,
+          37.734436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2030911244",
+      "properties": {
+        "@id": "node/2030911244",
+        "ele": "1633",
+        "name": "Monti Nespole 1",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9209033,
+          37.7344274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2044621908",
+      "properties": {
+        "@id": "node/2044621908",
+        "name": "Monte Vetore",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9836029,
+          37.6911017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2055712131",
+      "properties": {
+        "@id": "node/2055712131",
+        "ele": "1191.9",
+        "name": "Monte Caliatu",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0876008,
+          37.737112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2082301306",
+      "properties": {
+        "@id": "node/2082301306",
+        "description": "Punto massimo di arrivo della lava del 1992 nonché il punto di più facile accesso",
+        "name": "La colata lavica del 1992",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.09445,
+          37.7027396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2254725678",
+      "properties": {
+        "@id": "node/2254725678",
+        "ele": "1673.1",
+        "name": "Monte Faggi",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9910999,
+          37.6872059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2254761323",
+      "properties": {
+        "@id": "node/2254761323",
+        "ele": "1130",
+        "name": "Monte Guardiola",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0045654,
+          37.6591684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2254761328",
+      "properties": {
+        "@id": "node/2254761328",
+        "ele": "1103",
+        "name": "Monte Leone",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9996014,
+          37.6577378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2254823026",
+      "properties": {
+        "@id": "node/2254823026",
+        "ele": "1198",
+        "name": "Monte San Leo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.984389,
+          37.6554842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255020141",
+      "properties": {
+        "@id": "node/2255020141",
+        "ele": "2172",
+        "name": "Monte Castellazzo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9912318,
+          37.7069498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255020159",
+      "properties": {
+        "@id": "node/2255020159",
+        "ele": "2179.6",
+        "name": "Monte Nero",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9842691,
+          37.7112104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255020166",
+      "properties": {
+        "@id": "node/2255020166",
+        "ele": "2229.0",
+        "name": "Monte Rinatura",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9861681,
+          37.7133917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255020171",
+      "properties": {
+        "@id": "node/2255020171",
+        "ele": "2057",
+        "name": "Monti Calcarazzi o Corvo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0081166,
+          37.7045652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255020179",
+      "properties": {
+        "@id": "node/2255020179",
+        "name": "Monti Calcarazzi o Corvo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0083947,
+          37.7059215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255067564",
+      "properties": {
+        "@id": "node/2255067564",
+        "ele": "1631",
+        "name": "Monte Croce di Pietra",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9775922,
+          37.6857178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255067568",
+      "properties": {
+        "@id": "node/2255067568",
+        "ele": "1516.3",
+        "name": "Monte Parmentelli",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9684326,
+          37.6799455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255067572",
+      "properties": {
+        "@id": "node/2255067572",
+        "ele": "1615",
+        "name": "Monte Torcicoda",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.974793,
+          37.6850301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255104898",
+      "properties": {
+        "@id": "node/2255104898",
+        "ele": "1546",
+        "name": "Monte Giacca",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9867548,
+          37.6829536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255288338",
+      "properties": {
+        "@id": "node/2255288338",
+        "ele": "1650",
+        "name": "Monte Forno",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9276744,
+          37.7264054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255288345",
+      "properties": {
+        "@id": "node/2255288345",
+        "ele": "1764",
+        "name": "Monte Mezza Luna",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9354688,
+          37.7486026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255288350",
+      "properties": {
+        "@id": "node/2255288350",
+        "ele": "1636",
+        "name": "Monti Nespole 2",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9231904,
+          37.7348587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255288355",
+      "properties": {
+        "@id": "node/2255288355",
+        "ele": "1375.4",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.90267,
+          37.7388538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255325040",
+      "properties": {
+        "@id": "node/2255325040",
+        "ele": "2515",
+        "name": "I due Pizzi",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9992276,
+          37.7854558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255325043",
+      "properties": {
+        "@id": "node/2255325043",
+        "ele": "2122",
+        "name": "Monte Conca",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.970201,
+          37.7768537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255325045",
+      "properties": {
+        "@id": "node/2255325045",
+        "ele": "1973",
+        "name": "Monte Guardirazzi",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9635383,
+          37.7794766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2255417868",
+      "properties": {
+        "@id": "node/2255417868",
+        "ele": "1752.6",
+        "name": "Monte Baracca",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0498905,
+          37.7811071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2264553833",
+      "properties": {
+        "@id": "node/2264553833",
+        "ele": "2515",
+        "name": "Monte Grigio",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9947432,
+          37.7827146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2265840775",
+      "properties": {
+        "@id": "node/2265840775",
+        "ele": "1149",
+        "name": "Monte Mazzo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9713858,
+          37.6561617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2269303355",
+      "properties": {
+        "@id": "node/2269303355",
+        "ele": "2932",
+        "name": "Punta Lucia",
+        "natural": "peak",
+        "wikidata": "Q31639308"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9858467,
+          37.7647822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2271703394",
+      "properties": {
+        "@id": "node/2271703394",
+        "ele": "1316",
+        "name": "Pizzo Petrisi",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8957239,
+          37.7818472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2375596316",
+      "properties": {
+        "@id": "node/2375596316",
+        "direction": "290",
+        "name": "Belvedere",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8269833,
+          37.6651871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2426550986",
+      "properties": {
+        "@id": "node/2426550986",
+        "ele": "1292",
+        "name": "Monte Pomiciaro",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0334868,
+          37.8398251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2541003724",
+      "properties": {
+        "@id": "node/2541003724",
+        "ele": "1850",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9437224,
+          37.7437372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2541004768",
+      "properties": {
+        "@id": "node/2541004768",
+        "ele": "1827",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.938778,
+          37.7415952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2631325801",
+      "properties": {
+        "@id": "node/2631325801",
+        "ele": "640",
+        "name": "Monte Troina",
+        "natural": "peak",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0603545,
+          37.6118505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2926328848",
+      "properties": {
+        "@id": "node/2926328848",
+        "ele": "1394.2",
+        "name": "Monte Piniteddu",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0146144,
+          37.6761412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2932877695",
+      "properties": {
+        "@id": "node/2932877695",
+        "ele": "1237.8",
+        "name": "Monte Albero",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0184618,
+          37.665111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2954092477",
+      "properties": {
+        "@id": "node/2954092477",
+        "name": "Monte Elici",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9723985,
+          37.6631181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2965940354",
+      "properties": {
+        "@id": "node/2965940354",
+        "ele": "703.7",
+        "name": "Monte Santo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1247536,
+          37.8534411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3040626456",
+      "properties": {
+        "@id": "node/3040626456",
+        "ele": "1338",
+        "name": "Monte Crisimo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0937182,
+          37.7962556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3052522553",
+      "properties": {
+        "@id": "node/3052522553",
+        "ele": "709",
+        "name": "Monte Capreria",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9307249,
+          37.6306798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3079070402",
+      "properties": {
+        "@id": "node/3079070402",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0638294,
+          37.7509578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3079885476",
+      "properties": {
+        "@id": "node/3079885476",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0256384,
+          37.709488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3167176169",
+      "properties": {
+        "@id": "node/3167176169",
+        "ele": "1361",
+        "name": "Monte Piluso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9448308,
+          37.8283688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3393994314",
+      "properties": {
+        "@id": "node/3393994314",
+        "ele": "1834",
+        "name": "Monte Solfizio",
+        "natural": "peak",
+        "note": "550+-50 A.D."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0277302,
+          37.7019353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3452720585",
+      "properties": {
+        "@id": "node/3452720585",
+        "name": "Monte Dolce",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.060217,
+          37.8576783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3491658755",
+      "properties": {
+        "@id": "node/3491658755",
+        "ele": "827",
+        "name": "Poggio Pecoraro",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9311047,
+          37.6457469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3633721487",
+      "properties": {
+        "@id": "node/3633721487",
+        "description": "Colata lavica levigata dal torrente",
+        "ele": "1930",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9666302,
+          37.7112103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3672228303",
+      "properties": {
+        "@id": "node/3672228303",
+        "name": "Monte Rittmann",
+        "natural": "peak",
+        "note": "Eruzione 1986-1987"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0274666,
+          37.7555157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3700785725",
+      "properties": {
+        "@id": "node/3700785725",
+        "ele": "1190",
+        "name": "Monte San Giuseppe",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8780523,
+          37.734164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3700810866",
+      "properties": {
+        "@id": "node/3700810866",
+        "man_made": "survey_point",
+        "name": "Valle del Bove",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0430214,
+          37.709888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3702748883",
+      "properties": {
+        "@id": "node/3702748883",
+        "ele": "1720",
+        "name": "Monte dei Santi",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9663881,
+          37.6940315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3715804175",
+      "properties": {
+        "@id": "node/3715804175",
+        "ele": "1387",
+        "name": "Monte Gallobianco",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9052851,
+          37.7199782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3737534592",
+      "properties": {
+        "@id": "node/3737534592",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1351502,
+          37.8762307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3737534593",
+      "properties": {
+        "@id": "node/3737534593",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1267661,
+          37.8786179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780365924",
+      "properties": {
+        "@id": "node/3780365924",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1255235,
+          37.8803513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3794362689",
+      "properties": {
+        "@id": "node/3794362689",
+        "name": "Monte Lupo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0172698,
+          37.7035265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3817732700",
+      "properties": {
+        "@id": "node/3817732700",
+        "ele": "1361",
+        "name": "Monte Corruccio",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0742565,
+          37.8148871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3892206780",
+      "properties": {
+        "@id": "node/3892206780",
+        "name": "Rocca Spada I",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0477581,
+          37.7499095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3941926917",
+      "properties": {
+        "@id": "node/3941926917",
+        "name": "Monte De Fiore 2 (1974)",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9236969,
+          37.7437539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3956775947",
+      "properties": {
+        "@id": "node/3956775947",
+        "name": "Monte Nero",
+        "natural": "peak",
+        "note": "Eruzione 1537"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0052364,
+          37.689649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3992452020",
+      "properties": {
+        "@id": "node/3992452020",
+        "ele": "1171.6",
+        "name": "Monte Inchiuso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8711427,
+          37.7502884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4005717830",
+      "properties": {
+        "@id": "node/4005717830",
+        "ele": "962",
+        "name": "Monte Fallacca",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1028896,
+          37.8201943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4012455457",
+      "properties": {
+        "@id": "node/4012455457",
+        "ele": "1155",
+        "name": "Monte Stornello",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1130701,
+          37.7873037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4138863052",
+      "properties": {
+        "@id": "node/4138863052",
+        "ele": "1715",
+        "name": "Monte Pomiciaro",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0565292,
+          37.7129071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340518438",
+      "properties": {
+        "@id": "node/4340518438",
+        "name": "Monte Monaco",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0563287,
+          37.7006544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4340546495",
+      "properties": {
+        "@id": "node/4340546495",
+        "ele": "596",
+        "name": "Monte Rosso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0966483,
+          37.6495365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4439318760",
+      "properties": {
+        "@id": "node/4439318760",
+        "ele": "1176.3",
+        "name": "Monte Fior di Cosimo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0802364,
+          37.7093695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4439321520",
+      "properties": {
+        "@id": "node/4439321520",
+        "name": "Monte Tondo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0781313,
+          37.7094446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4498179976",
+      "properties": {
+        "@id": "node/4498179976",
+        "description": "è una elevazione, un monte posto sullo scudo dell'Etna, si recepisce vedendo il panorama da basso dall'abitato. In alcuni documenti viene chiamato Arione (forse voce dialettale quale 'ventoso'",
+        "name": "Airone",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0785353,
+          37.6853119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4498930850",
+      "properties": {
+        "@id": "node/4498930850",
+        "name": "Contrada Piricoco",
+        "natural": "peak",
+        "place": "locality"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0743243,
+          37.6809461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4514395830",
+      "properties": {
+        "@id": "node/4514395830",
+        "name": "Belvedere di Calanna",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0662798,
+          37.7112742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4641968934",
+      "properties": {
+        "@id": "node/4641968934",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0062434,
+          37.7168598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4684472485",
+      "properties": {
+        "@id": "node/4684472485",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1421975,
+          37.8677688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4719154768",
+      "properties": {
+        "@id": "node/4719154768",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0099735,
+          37.7285729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4719376493",
+      "properties": {
+        "@id": "node/4719376493",
+        "ele": "1728",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9733144,
+          37.6929887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4723784279",
+      "properties": {
+        "@id": "node/4723784279",
+        "name": "Monte Cumìn",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9914635,
+          37.766641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4784151044",
+      "properties": {
+        "@id": "node/4784151044",
+        "ele": "1240",
+        "name": "Serra Buffa",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1052581,
+          37.781015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5041294532",
+      "properties": {
+        "@id": "node/5041294532",
+        "ele": "770",
+        "name": "Monte Pedara",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1318216,
+          37.7591884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5041294533",
+      "properties": {
+        "@id": "node/5041294533",
+        "ele": "712",
+        "name": "Monte Scuderi",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1370251,
+          37.756296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5398074458",
+      "properties": {
+        "@id": "node/5398074458",
+        "description": "Piccolo cratere avventizio di incerta datazione.",
+        "ele": "683",
+        "name": "Monte San Nicolò",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0829458,
+          37.6384687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5398098258",
+      "properties": {
+        "@id": "node/5398098258",
+        "description": "Modesto cratere avventizio senza denominazione di incerta datazione. Privato, è sede di coltivazioni su terrazzamenti.",
+        "ele": "670",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0751482,
+          37.6364469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5398144860",
+      "properties": {
+        "@id": "node/5398144860",
+        "ele": "642.3",
+        "name": "Monte Cateratte",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0873725,
+          37.6496526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5398152643",
+      "properties": {
+        "@id": "node/5398152643",
+        "ele": "660.4",
+        "name": "Salto del Corvo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0870268,
+          37.6554267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5809470116",
+      "properties": {
+        "@id": "node/5809470116",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0113021,
+          37.6189443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5852905080",
+      "properties": {
+        "@id": "node/5852905080",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9852094,
+          37.6807487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5920340555",
+      "properties": {
+        "@id": "node/5920340555",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0675232,
+          37.7473818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6445363646",
+      "properties": {
+        "@id": "node/6445363646",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9986399,
+          37.7179564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6501542054",
+      "properties": {
+        "@id": "node/6501542054",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0115634,
+          37.6175841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6699268201",
+      "properties": {
+        "@id": "node/6699268201",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0369894,
+          37.758934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6702683511",
+      "properties": {
+        "@id": "node/6702683511",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0491238,
+          37.7531171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7017558730",
+      "properties": {
+        "@id": "node/7017558730",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0185996,
+          37.6872384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7566715678",
+      "properties": {
+        "@id": "node/7566715678",
+        "ele": "822",
+        "name": "Monte Pizzo",
+        "natural": "peak",
+        "wikidata": "Q31610108"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1341069,
+          37.8711185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7566715679",
+      "properties": {
+        "@id": "node/7566715679",
+        "ele": "629.5",
+        "name": "Monte Acitano",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1475394,
+          37.8795958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7566757188",
+      "properties": {
+        "@id": "node/7566757188",
+        "ele": "679",
+        "name": "Poggio Coddavina",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1416385,
+          37.8795069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7812137916",
+      "properties": {
+        "@id": "node/7812137916",
+        "ele": "2253",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9735051,
+          37.7295159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8138369424",
+      "properties": {
+        "@id": "node/8138369424",
+        "ele": "1629.1",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9950612,
+          37.8236965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8327642752",
+      "properties": {
+        "@id": "node/8327642752",
+        "name": "Pizzo Filicia",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8767232,
+          37.829271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8327934722",
+      "properties": {
+        "@id": "node/8327934722",
+        "name": "Poggio Pizzo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8748697,
+          37.8283188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8514415499",
+      "properties": {
+        "@id": "node/8514415499",
+        "note": "Punto esposto",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.053685,
+          37.712678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8656247591",
+      "properties": {
+        "@id": "node/8656247591",
+        "name": "Hornito di Monte Intraleo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9107091,
+          37.7217975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9270213401",
+      "properties": {
+        "@id": "node/9270213401",
+        "ele": "1063.8",
+        "name": "Monte Ragamo",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1121557,
+          37.797984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9278236700",
+      "properties": {
+        "@id": "node/9278236700",
+        "ele": "1505.1",
+        "name": "Rocca Palombe",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0607484,
+          37.7460612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9332924786",
+      "properties": {
+        "@id": "node/9332924786",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0991617,
+          37.6662785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9676315632",
+      "properties": {
+        "@id": "node/9676315632",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0051101,
+          37.7005336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9725572439",
+      "properties": {
+        "@id": "node/9725572439",
+        "name": "Monte Difeso",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0468745,
+          37.6459539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10121418291",
+      "properties": {
+        "@id": "node/10121418291",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0903456,
+          37.731775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10711744959",
+      "properties": {
+        "@id": "node/10711744959",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9997285,
+          37.7297238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10711752960",
+      "properties": {
+        "@id": "node/10711752960",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0016941,
+          37.7355576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10731571700",
+      "properties": {
+        "@id": "node/10731571700",
+        "name": "Belvedere",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1069649,
+          37.692069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10931087866",
+      "properties": {
+        "@id": "node/10931087866",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0633381,
+          37.7807458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10931105720",
+      "properties": {
+        "@id": "node/10931105720",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.026722,
+          37.6658082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10931115930",
+      "properties": {
+        "@id": "node/10931115930",
+        "description": "view to Etna",
+        "direction": "SW",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0627704,
+          37.7966158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10937923108",
+      "properties": {
+        "@id": "node/10937923108",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.117313,
+          37.722189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11628136410",
+      "properties": {
+        "@id": "node/11628136410",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9890651,
+          37.6832922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11652850763",
+      "properties": {
+        "@id": "node/11652850763",
+        "description": "From the top of the tower",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8317689,
+          37.6626147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11741371356",
+      "properties": {
+        "@id": "node/11741371356",
+        "direction": "S-N",
+        "ele": "1270",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.88738,
+          37.747508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11997644753",
+      "properties": {
+        "@id": "node/11997644753",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0084572,
+          37.6714428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12568250065",
+      "properties": {
+        "@id": "node/12568250065",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0954514,
+          37.6491203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12723522750",
+      "properties": {
+        "@id": "node/12723522750",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0054681,
+          37.6973131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12730789027",
+      "properties": {
+        "@id": "node/12730789027",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9496356,
+          37.8794058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12875614887",
+      "properties": {
+        "@id": "node/12875614887",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0052633,
+          37.6984237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13063481885",
+      "properties": {
+        "@id": "node/13063481885",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0095452,
+          37.7245536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13610016583",
+      "properties": {
+        "@id": "node/13610016583",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1155844,
+          37.704624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13652274435",
+      "properties": {
+        "@id": "node/13652274435",
+        "name": "Crateri Laudani",
+        "name:etymology": "Salvo Laudani",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0055663,
+          37.708012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13778997788",
+      "properties": {
+        "@id": "node/13778997788",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9491129,
+          37.8794323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13811177435",
+      "properties": {
+        "@id": "node/13811177435",
+        "direction": "270",
+        "name": "Vista Selina",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9379487,
+          37.7394609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13990617701",
+      "properties": {
+        "@id": "node/13990617701",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0729225,
+          37.693689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14139738684",
+      "properties": {
+        "@id": "node/14139738684",
+        "access": "yes",
+        "highway": "emergency_bay",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9883424,
+          37.691924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14139738687",
+      "properties": {
+        "@id": "node/14139738687",
+        "access": "yes",
+        "highway": "emergency_bay",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9920422,
+          37.6970356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14139739726",
+      "properties": {
+        "@id": "node/14139739726",
+        "access": "yes",
+        "highway": "emergency_bay",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9924527,
+          37.6894176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14232265895",
+      "properties": {
+        "@id": "node/14232265895",
+        "description": "E' grande cratere non datato in quanto molto antico. Il toponimo Serra Pizzuta trae origine dalla sua forma, mentre l'orgine del termine Calvarina non è nota.",
+        "ele": "1702.2",
+        "name": "Monte Serra Pizzuta Calvarina",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0250865,
+          37.6919266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14258878659",
+      "properties": {
+        "@id": "node/14258878659",
+        "name": "Monte Stempato",
+        "natural": "peak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0647909,
+          37.6939086
+        ]
+      }
+    }
+  ]
+}
